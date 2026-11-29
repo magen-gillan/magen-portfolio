@@ -13,7 +13,6 @@ window.MAGEN_APPS = [
       en: ["Powerful local playback with customizable gestures", "Folder browsing, local playlists and favorites", "Arabic subtitles, frame stepping and HDR-to-SDR", "Watched history and a dedicated Shorts mode"],
       ar: ["تشغيل محلي قوي وإيماءات قابلة للتخصيص", "تصفح المجلدات وقوائم تشغيل ومفضلة محلية", "ترجمات عربية وتنقل بين الإطارات وتحويل HDR إلى SDR", "سجل مشاهدة ووضع مخصص للفيديوهات القصيرة"]
     },
-    iconPath: "app/src/main/ic_launcher-web.png",
     versionFallback: "v5.5.10",
     apkFallback: "https://github.com/magen-gillan/magen-player/releases/download/v5.5.10/magen-player-arm64-v8a.apk",
     releaseFallback: "https://github.com/magen-gillan/magen-player/releases/latest",
@@ -36,7 +35,6 @@ window.MAGEN_APPS = [
       en: ["Share a link from another app to start", "Background progress and resumable downloads", "Simple and advanced modes", "MP3 conversion and subtitle merging; no ads or tracking"],
       ar: ["شارك الرابط من أي تطبيق لبدء التنزيل", "تنزيلات بالخلفية قابلة للاستكمال مع إظهار التقدم", "وضع بسيط وآخر متقدم", "تحويل MP3 ودمج الترجمات دون إعلانات أو تتبع"]
     },
-    iconPath: "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
     versionFallback: "v2.2.11",
     apkFallback: "https://github.com/magen-gillan/Magen-download/releases/download/v2.2.11/Magen-download-2.2.11-arm64.apk",
     releaseFallback: "https://github.com/magen-gillan/Magen-download/releases/latest",
@@ -59,7 +57,6 @@ window.MAGEN_APPS = [
       en: ["Natural numeric sorting for tracks", "Custom folder artwork and clean folder names", "Reliable playback from the file manager", "Automatic library scanning, Arabic RTL and no tracking"],
       ar: ["ترتيب رقمي طبيعي للمقاطع", "صور مخصصة للمجلدات وأسماء واضحة", "تشغيل موثوق عند الفتح من مدير الملفات", "فحص تلقائي للمكتبة ودعم RTL دون تتبع"]
     },
-    iconPath: "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
     versionFallback: "v2.9.10",
     apkFallback: "https://github.com/magen-gillan/magen-audio/releases/download/v2.9.10/latest.apk",
     releaseFallback: "https://github.com/magen-gillan/magen-audio/releases/latest",
@@ -82,7 +79,6 @@ window.MAGEN_APPS = [
       en: ["Multiple albums from folders on your phone", "Schedules, on-unlock changes and one-tap refresh", "Separate home-screen and lock-screen sources", "Fill/Fit/Stretch modes, shuffle and reboot rescheduling"],
       ar: ["ألبومات متعددة من مجلدات الهاتف", "جدولة وتغيير عند فتح القفل أو بضغطة واحدة", "مصادر مستقلة للشاشة الرئيسية وشاشة القفل", "أنماط عرض متعددة وترتيب عشوائي واستئناف بعد التشغيل"]
     },
-    iconPath: "app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
     versionFallback: "v4.0.16",
     apkFallback: "https://github.com/magen-gillan/magen-wallpaper/releases/download/v4.0.16/latest.apk",
     releaseFallback: "https://github.com/magen-gillan/magen-wallpaper/releases/latest",

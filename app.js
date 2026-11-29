@@ -24,19 +24,15 @@
       faq4Q: "Do the apps support Arabic", faq4A: "Yes. The site and the apps support Arabic and English, and Magen Audio includes full Arabic and right to left support.",
       faq5Q: "Do the apps work without internet", faq5A: "Apps that work with your local library, such as Player, Audio and Wallpaper, are built for files on your device. Download needs internet to fetch media from supported sites.",
       faq6Q: "How do I follow new releases", faq6A: "Watch the app repository on GitHub or check the releases section on this page, which reads the latest public release for each app.",
-      heroEyebrow: "INDEPENDENT MAKER · ANDROID STUDIO", heroTitleA: "Small ideas.", heroTitleB: "Thoughtfully built.",
-      heroLede: "I make useful Android tools that feel a little more human — shaped by curiosity, careful details, and the people who use them.",
-      exploreApps: "Explore the apps", githubProfile: "Visit GitHub", heroFootnote: "A focused collection of tools for everyday Android.",
-      alishaName: "Alisha", alishaRole: "Your guide to Magen", alishaOpen: "Meet Alisha", alishaClose: "Close Alisha's note", alishaPrompt: "TAP", alishaMessage: "Hi, I’m Alisha. I can guide you to the Magen app for video, downloads, music or wallpapers.", alishaAction: "Explore the four apps", liveLabel: "HERE", scrollCue: "SCROLL TO EXPLORE",
-      metricApps: "ANDROID APPS", metricLanguages: "LANGUAGES", metricCare: "CARE IN EVERY DETAIL",
+      heroEyebrow: "INDEPENDENT MAKER · ANDROID STUDIO", scrollCue: "SCROLL TO EXPLORE",
       appsEyebrow: "TOOLS FOR YOUR PHONE", appsTitle: "Meet the Magen apps.",
       appsIntro: "Each one has a clear job: play your media, bring a download within reach, keep music organized, or make your favorite wallpapers feel alive.",
       statsEyebrow: "GITHUB RELEASE METRICS", statsTitle: "Downloads, straight from GitHub.", statsIntro: "An all-release count of APK file downloads across the four public repositories.",
       statsTotalLabel: "TOTAL APK DOWNLOADS", statsSummaryDetail: "Combined across all four apps", statsSourceLabel: "GITHUB RELEASE APK COUNTS", statsChecking: "CHECKING GITHUB…", statsLive: "LIVE FROM GITHUB", statsSaved: "SHOWING SAVED COUNTS", statsPartial: "PARTIAL GITHUB DATA", statsUnavailable: "GITHUB DATA UNAVAILABLE",
       statsDownloadLabel: "APK file downloads", statsNoData: "Download counts are temporarily unavailable.", statsOpenRepo: "View repository", statsFootnote: "Counts sum GitHub's download_count for every APK file attached to public releases. Separate APK variants have separate counters. These are file downloads, not unique people, app installs or active users. Values are cached in this browser for 30 minutes to stay within GitHub's public API limits.",
-      liveRelease: "LATEST PUBLIC RELEASES", releaseChecking: "CHECKING GITHUB…", releaseLive: "LIVE FROM GITHUB", releaseFallback: "SHOWING SAVED RELEASE INFO",
+      liveRelease: "LATEST PUBLIC RELEASES", releaseChecking: "CHECKING GITHUB…", releaseLive: "LIVE FROM GITHUB", releaseFallback: "SHOWING SAVED RELEASE INFO", releaseSaved: "SAVED IN THIS BROWSER",
       downloadLatest: "Download latest version", sourceCode: "Source", details: "Details", allReleases: "All releases", appNumber: "APP",
-      detailHighlights: "WHAT IT DOES WELL", screenshotsPending: "PROVIDED APP VISUAL", screenshotsPendingLong: "The supplied visual is shown here as part of this app's identity.", appIconAlt: "App icon", mediaLabel: "APP VISUAL", techLabel: "BUILT WITH",
+      detailHighlights: "WHAT IT DOES WELL", screenshotsPendingLong: "The supplied visual is shown here as part of this app's identity.", mediaLabel: "APP VISUAL", techLabel: "BUILT WITH",
       aboutEyebrow: "A NOTE FROM THE MAKER", aboutTitle: "Technology should feel useful, calm, and a little bit delightful.",
       aboutBody: "Magen is an independent collection of Android projects built around a simple idea: thoughtful software can make everyday things easier without getting in the way. Alisha is the friendly face that connects them.",
       moreOnGithub: "More of the work on GitHub", makerLabel: "THE PERSON BEHIND MAGEN", closingEyebrow: "BUILT IN THE OPEN",
@@ -44,8 +40,7 @@
       browseApps: "Browse all apps", footerNote: "Made with intention. Shared in the open.",
       languageSwitch: "عربي", languageAria: "Switch to Arabic", themeLight: "Switch to light theme", themeDark: "Switch to dark theme",
       menuOpen: "Open navigation", menuClose: "Close navigation", closeDetails: "Close details", downloadAlt: "Download latest version",
-      releaseLabel: "LATEST", apiUnavailable: "Live release info is temporarily unavailable. Showing the latest saved links.",
-      mediaLabel: "ALISHA / MAGEN GUIDE"
+      apiUnavailable: "Live release info is temporarily unavailable. Showing the latest saved links."
     },
     ar: {
       navHome: "الرئيسية", navApps: "التطبيقات", navStats: "التنزيلات", navAbout: "عن Magen",
@@ -70,19 +65,15 @@
       faq4Q: "هل تدعم التطبيقات العربية", faq4A: "نعم. يدعم الموقع والتطبيقات العربية والإنجليزية، ويتضمن Magen Audio دعمًا كاملًا للعربية واتجاه الكتابة من اليمين إلى اليسار.",
       faq5Q: "هل تعمل التطبيقات دون إنترنت", faq5A: "التطبيقات التي تعمل مع مكتبتك المحلية مثل Player وAudio وWallpaper مبنية لملفات جهازك. أما Download فيحتاج إلى الإنترنت لجلب الوسائط من المواقع المدعومة.",
       faq6Q: "كيف أتابع الإصدارات الجديدة", faq6A: "تابع مستودع التطبيق على GitHub أو راجع قسم الإصدارات في هذه الصفحة، فهو يقرأ أحدث إصدار عام لكل تطبيق.",
-      heroEyebrow: "صانع مستقل · تطبيقات أندرويد", heroTitleA: "أفكار صغيرة.", heroTitleB: "تنفيذ بعناية.",
-      heroLede: "أصنع أدوات أندرويد مفيدة وقريبة من الناس، بتصميمها بدافع الفضول والاهتمام بالتفاصيل ومن يستخدمها.",
-      exploreApps: "اكتشف التطبيقات", githubProfile: "GitHub", heroFootnote: "مجموعة مركزة من الأدوات اليومية لأندرويد.",
-      alishaName: "أليشا", alishaRole: "دليلتك إلى Magen", alishaOpen: "تعرّف إلى أليشا", alishaClose: "إغلاق رسالة أليشا", alishaPrompt: "اضغط", alishaMessage: "مرحبًا، أنا أليشا. أساعدك في العثور على تطبيق Magen المناسب للفيديو أو التنزيل أو الموسيقى أو الخلفيات.", alishaAction: "استكشف التطبيقات الأربعة", liveLabel: "معك", scrollCue: "تابع لاكتشاف المزيد",
-      metricApps: "تطبيقات أندرويد", metricLanguages: "لغتان", metricCare: "عناية بكل تفصيل",
+      heroEyebrow: "صانع مستقل · تطبيقات أندرويد", scrollCue: "تابع لاكتشاف المزيد",
       appsEyebrow: "أدوات لهاتفك", appsTitle: "تعرّف إلى تطبيقات Magen.",
       appsIntro: "لكل تطبيق مهمة واضحة: تشغيل وسائطك، وتنزيل ما تحتاجه، وتنظيم موسيقاك، أو جعل خلفياتك المفضلة أكثر حيوية.",
       statsEyebrow: "إحصاءات إصدارات GitHub", statsTitle: "التنزيلات من GitHub مباشرة.", statsIntro: "مجموع تنزيلات ملفات APK عبر الإصدارات العامة للمستودعات الأربعة.",
       statsTotalLabel: "إجمالي تنزيلات ملفات APK", statsSummaryDetail: "مجموع التطبيقات الأربعة", statsSourceLabel: "عدادات ملفات APK في GitHub Releases", statsChecking: "جارٍ التحقق من GitHub…", statsLive: "مباشر من GitHub", statsSaved: "عرض أعداد محفوظة", statsPartial: "بيانات GitHub جزئية", statsUnavailable: "بيانات GitHub غير متاحة",
       statsDownloadLabel: "تنزيلات ملفات APK", statsNoData: "تعذر جلب عدادات التنزيل مؤقتًا.", statsOpenRepo: "فتح المستودع", statsFootnote: "تجمع الأرقام download_count الذي يعرضه GitHub لكل ملفات APK المرفقة بالإصدارات العامة. لكل ملف أو نسخة بديلة عداد مستقل. هذه تنزيلات للملفات وليست عدد الأشخاص أو التثبيتات أو المستخدمين النشطين. تحفظ القيم في هذا المتصفح 30 دقيقة لمراعاة حدود واجهة GitHub العامة.",
-      liveRelease: "أحدث الإصدارات العامة", releaseChecking: "جارٍ التحقق من GitHub…", releaseLive: "مباشر من GitHub", releaseFallback: "عرض بيانات الإصدار المحفوظة",
+      liveRelease: "أحدث الإصدارات العامة", releaseChecking: "جارٍ التحقق من GitHub…", releaseLive: "مباشر من GitHub", releaseFallback: "عرض بيانات الإصدار المحفوظة", releaseSaved: "محفوظة في هذا المتصفح",
       downloadLatest: "تنزيل أحدث إصدار", sourceCode: "المصدر", details: "التفاصيل", allReleases: "كل الإصدارات", appNumber: "تطبيق",
-      detailHighlights: "أبرز ما يقدمه", screenshotsPending: "الصورة المرفقة للتطبيق", screenshotsPendingLong: "تظهر الصورة المرفقة هنا كجزء من هوية هذا التطبيق.", appIconAlt: "أيقونة التطبيق", mediaLabel: "صورة التطبيق", techLabel: "مبني باستخدام",
+      detailHighlights: "أبرز ما يقدمه", screenshotsPendingLong: "تظهر الصورة المرفقة هنا كجزء من هوية هذا التطبيق.", mediaLabel: "صورة التطبيق", techLabel: "مبني باستخدام",
       aboutEyebrow: "ملاحظة من المطوّر", aboutTitle: "ينبغي أن تكون التقنية مفيدة وهادئة، وفيها لمسة من المتعة.",
       aboutBody: "Magen مجموعة مستقلة من مشاريع أندرويد تقوم على فكرة بسيطة: يمكن للبرمجيات المدروسة أن تسهّل تفاصيل يومك دون أن تقف في طريقك. وأليشا هي الوجه الودود الذي يجمع هذه التطبيقات.",
       moreOnGithub: "شاهد المزيد من العمل على GitHub", makerLabel: "الشخص وراء MAGEN", closingEyebrow: "مفتوح المصدر",
@@ -90,8 +81,7 @@
       browseApps: "تصفح التطبيقات", footerNote: "صُنع بعناية، ومتاح للجميع.",
       languageSwitch: "EN", languageAria: "Switch to English", themeLight: "التبديل إلى المظهر الفاتح", themeDark: "التبديل إلى المظهر الداكن",
       menuOpen: "فتح قائمة التنقل", menuClose: "إغلاق قائمة التنقل", closeDetails: "إغلاق التفاصيل", downloadAlt: "تنزيل أحدث إصدار",
-      releaseLabel: "الأحدث", apiUnavailable: "تعذر جلب بيانات الإصدار مؤقتًا. تظهر روابط أحدث إصدار محفوظة.",
-      mediaLabel: "أليشا / دليلة MAGEN"
+      apiUnavailable: "تعذر جلب بيانات الإصدار مؤقتًا. تظهر روابط أحدث إصدار محفوظة."
     }
   };
   const CACHE_KEY = "magen-atlas-github-v2";
@@ -123,11 +113,6 @@
     return { tag_name: app.versionFallback, html_url: app.releaseFallback, published_at: "", asset: { name: app.downloadNameFallback, browser_download_url: app.apkFallback } };
   }
   function currentRelease(app) { return state.releases[app.id] || readAppCache(app.id, "release") || fallbackRelease(app); }
-  function imageUrl(app, path) {
-    return `https://raw.githubusercontent.com/magen-gillan/${encodeURIComponent(app.repo)}/main/${path.split("/").map(encodeURIComponent).join("/")}`;
-  }
-  function iconUrl(app) { return imageUrl(app, app.iconPath); }
-
   function renderApps() {
     const grid = $("#appsGrid");
     if (!grid) return;
@@ -210,7 +195,7 @@
       <h2 class="dialog-title" id="dialogTitle">${esc(app.name)}</h2>
       <p class="dialog-description">${esc(app.description[state.lang])}</p>
       <div class="dialog-columns"><div><span class="dialog-features-title">${esc(t("detailHighlights"))}</span><ul class="dialog-feature-list">${features}</ul></div>
-        <div class="dialog-media" role="img" aria-label="${esc(app.mediaAlt[state.lang])}"><img src="${esc(app.mediaPath)}" alt="${esc(app.mediaAlt[state.lang])}"><span>${esc(t("screenshotsPendingLong"))}</span></div></div>
+        <div class="dialog-media"><img src="${esc(app.mediaPath)}" alt="${esc(app.mediaAlt[state.lang])}"><span>${esc(t("screenshotsPendingLong"))}</span></div></div>
       <div class="dialog-stack">${esc(t("techLabel"))} · ${esc(app.stack)}</div>
       <div class="dialog-actions"><a class="download-button" href="${esc(secureHttpsUrl(rel.asset?.browser_download_url || app.apkFallback, app.apkFallback))}" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>${esc(t("downloadLatest"))}</a><a class="source-button" href="https://github.com/magen-gillan/${encodeURIComponent(app.repo)}" target="_blank" rel="noreferrer">${esc(t("sourceCode"))} ↗</a><a class="source-button" href="${esc(secureHttpsUrl(rel.html_url, app.releaseFallback))}" target="_blank" rel="noreferrer">${esc(t("allReleases"))} ↗</a></div>`;
   }
@@ -238,7 +223,7 @@
   }
   async function fetchAllReleases(app) {
     const releases = [];
-    for (let page = 1; ; page += 1) {
+    for (let page = 1; page <= 10; page += 1) {
       const batch = await fetchJson(`https://api.github.com/repos/magen-gillan/${encodeURIComponent(app.repo)}/releases?per_page=100&page=${page}`);
       if (!Array.isArray(batch)) throw new Error(`Unexpected releases response for ${app.repo}`);
       releases.push(...batch);
@@ -258,15 +243,8 @@
     try {
       const releases = await fetchAllReleases(app);
       const published = releases.filter((release) => !release.draft);
-      const latest = published.find((release) => !release.prerelease) || published[0];
-      const asset = latest && selectApk(latest.assets);
-      if (!latest || !asset) throw new Error(`No published APK release for ${app.repo}`);
-      const releaseData = {
-        tag_name: latest.tag_name || app.versionFallback,
-        html_url: latest.html_url || app.releaseFallback,
-        published_at: latest.published_at || "",
-        asset: { name: asset.name, browser_download_url: asset.browser_download_url }
-      };
+      // Download stats are computed independently: a release without an APK
+      // must not discard counts that are perfectly calculable.
       let totalDownloads = 0;
       let apkAssetCount = 0;
       for (const release of published) {
@@ -279,10 +257,20 @@
         }
       }
       const statsData = { totalDownloads, apkAssetCount, releaseCount: published.length };
-      state.releases[app.id] = releaseData;
       state.downloadStats[app.id] = { ...statsData, source: "live" };
-      setAppCache(app.id, "release", releaseData);
       setAppCache(app.id, "downloads", statsData);
+      const latest = published.find((release) => !release.prerelease) || published[0];
+      const asset = latest && selectApk(latest.assets);
+      if (latest && asset) {
+        const releaseData = {
+          tag_name: latest.tag_name || app.versionFallback,
+          html_url: latest.html_url || app.releaseFallback,
+          published_at: latest.published_at || "",
+          asset: { name: asset.name, browser_download_url: asset.browser_download_url }
+        };
+        state.releases[app.id] = releaseData;
+        setAppCache(app.id, "release", releaseData);
+      }
       renderApps();
       renderDownloadStats();
       if (state.dialogId === app.id) renderDialog(app);
@@ -292,17 +280,21 @@
       throw error;
     }
   }
+  function paintReleaseStatus() {
+    const status = $("#releaseStatus");
+    if (!status || state.releaseFailures === null) return;
+    const key = state.releaseFailures > 0 ? "releaseFallback"
+      : appList.length > 0 && state.releaseCacheHits >= appList.length ? "releaseSaved"
+      : "releaseLive";
+    status.textContent = t(key);
+    status.classList.toggle("is-live", key === "releaseLive");
+    status.classList.toggle("is-fallback", key !== "releaseLive");
+    status.title = state.releaseFailures ? t("apiUnavailable") : "";
+  }
   async function loadGitHubData() {
     const results = await Promise.allSettled(appList.map((app) => loadRepositoryData(app)));
     state.releaseFailures = results.filter((item) => item.status === "rejected").length;
-    const status = $("#releaseStatus");
-    if (status) {
-      const fallback = state.releaseFailures !== 0 || state.releaseCacheHits > 0;
-      status.textContent = t(fallback ? "releaseFallback" : "releaseLive");
-      status.classList.toggle("is-live", !fallback);
-      status.classList.toggle("is-fallback", fallback);
-      status.title = state.releaseFailures ? t("apiUnavailable") : "";
-    }
+    paintReleaseStatus();
   }
 
   function applyLanguage(lang, persist = true) {
@@ -313,14 +305,7 @@
       const value = t(node.dataset.i18n);
       if (value) node.textContent = value;
     });
-    const releaseStatus = $("#releaseStatus");
-    if (releaseStatus && state.releaseFailures !== null) {
-      const fallback = state.releaseFailures !== 0 || state.releaseCacheHits > 0;
-      releaseStatus.textContent = t(fallback ? "releaseFallback" : "releaseLive");
-      releaseStatus.classList.toggle("is-live", !fallback);
-      releaseStatus.classList.toggle("is-fallback", fallback);
-      releaseStatus.title = state.releaseFailures ? t("apiUnavailable") : "";
-    }
+    paintReleaseStatus();
     const languageButton = $("#languageToggle");
     if (languageButton) { languageButton.innerHTML = `${esc(t("languageSwitch"))} <span aria-hidden="true">↗</span>`; languageButton.setAttribute("aria-label", t("languageAria")); }
     const themeButton = $("#modeToggle");
@@ -366,16 +351,46 @@
     if (button) { button.setAttribute("aria-label", state.theme === "dark" ? t("themeLight") : t("themeDark")); button.title = button.getAttribute("aria-label"); }
     if (persist) { try { localStorage.setItem("magen-theme", state.theme); } catch { /* ignore unavailable storage */ } }
   }
+  let revealObserver = null;
   function observeReveals(root = document) {
     const items = $$(".reveal:not([data-observed])", root);
     if (!items.length) return;
     if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       items.forEach((item) => item.classList.add("is-visible")); return;
     }
-    const observer = new IntersectionObserver((entries, instance) => {
-      entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add("is-visible"); instance.unobserve(entry.target); } });
-    }, { threshold: .08, rootMargin: "0px 0px -28px 0px" });
-    items.forEach((item, index) => { item.dataset.observed = "true"; item.style.transitionDelay = `${Math.min(index % 2, 1) * 80}ms`; observer.observe(item); });
+    if (!revealObserver) {
+      revealObserver = new IntersectionObserver((entries, instance) => {
+        entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add("is-visible"); instance.unobserve(entry.target); } });
+      }, { threshold: .08, rootMargin: "0px 0px -28px 0px" });
+    }
+    items.forEach((item, index) => { item.dataset.observed = "true"; item.style.transitionDelay = `${Math.min(index % 2, 1) * 80}ms`; revealObserver.observe(item); });
+  }
+  function initDepthField() {
+    const stage = $("#depthFieldReact");
+    if (!stage) return;
+    const layers = $$(".depth-layer", stage);
+    const hero = stage.closest(".hero");
+    if (!layers.length || !hero) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !window.matchMedia("(pointer: fine)").matches) return;
+    let raf = null;
+    let targetX = 0, targetY = 0, currentX = 0, currentY = 0;
+    const tick = () => {
+      currentX += (targetX - currentX) * .06;
+      currentY += (targetY - currentY) * .06;
+      layers.forEach((layer) => {
+        const depth = parseFloat(layer.dataset.depth || "10");
+        layer.style.transform = `translate3d(${(-currentX * depth).toFixed(2)}px, ${(-currentY * depth).toFixed(2)}px, 0)`;
+      });
+      raf = Math.abs(targetX - currentX) > .001 || Math.abs(targetY - currentY) > .001 ? requestAnimationFrame(tick) : null;
+    };
+    const kick = () => { if (!raf) raf = requestAnimationFrame(tick); };
+    hero.addEventListener("pointermove", (event) => {
+      const rect = hero.getBoundingClientRect();
+      targetX = (event.clientX - rect.left) / rect.width - .5;
+      targetY = (event.clientY - rect.top) / rect.height - .5;
+      kick();
+    });
+    hero.addEventListener("pointerleave", () => { targetX = 0; targetY = 0; kick(); });
   }
   function detectBrowserLanguage() {
     const languages = [navigator.language, ...(Array.isArray(navigator.languages) ? navigator.languages : [])].filter(Boolean);
@@ -401,6 +416,7 @@
     renderApps();
     renderDownloadStats();
     observeReveals();
+    initDepthField();
     $("#yearNow").textContent = String(new Date().getFullYear());
     $("#languageToggle").addEventListener("click", () => applyLanguage(state.lang === "en" ? "ar" : "en"));
     $("#modeToggle").addEventListener("click", () => applyTheme(state.theme === "dark" ? "light" : "dark"));
