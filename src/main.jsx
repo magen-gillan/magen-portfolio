@@ -6,8 +6,8 @@ import "./site-react.css";
 
 const asset = (name) => `${import.meta.env.BASE_URL}assets/${name}`;
 const images = [
-  asset("magen-mark.jpg"),
-  asset("alisha-guide.png"),
+  asset("magen-logo.svg"),
+  asset("alisha-poster.webp"),
   asset("magen-audio.jpg"),
   asset("magen-download.jpg"),
   asset("magen-player.jpg"),
