@@ -20,7 +20,7 @@ window.MAGEN_APPS = [
     downloadNameFallback: "magen-player-arm64-v8a.apk",
     stack: "libmpv · Jetpack Compose",
     accent: "#58d8ef",
-    mediaPath: "assets/magen-player.jpg",
+    mediaPath: "public/assets/magen-player.jpg",
     mediaAlt: { en: "Magen Player app artwork", ar: "صورة تطبيق Magen Player" }
   },
   {
@@ -43,7 +43,7 @@ window.MAGEN_APPS = [
     downloadNameFallback: "Magen-download-2.2.11-arm64.apk",
     stack: "yt-dlp · Android",
     accent: "#9b8cff",
-    mediaPath: "assets/magen-download.jpg",
+    mediaPath: "public/assets/magen-download.jpg",
     mediaAlt: { en: "Magen Download app artwork", ar: "صورة تطبيق Magen Download" }
   },
   {
@@ -66,7 +66,7 @@ window.MAGEN_APPS = [
     downloadNameFallback: "latest.apk",
     stack: "Kotlin · Media3 · Compose",
     accent: "#f4bc70",
-    mediaPath: "assets/magen-audio.jpg",
+    mediaPath: "public/assets/magen-audio.jpg",
     mediaAlt: { en: "Magen Audio app artwork", ar: "صورة تطبيق Magen Audio" }
   },
   {
@@ -89,7 +89,7 @@ window.MAGEN_APPS = [
     downloadNameFallback: "latest.apk",
     stack: "Android · WallpaperManager",
     accent: "#7ad7a1",
-    mediaPath: "assets/magen-wallpaper.jpg",
+    mediaPath: "public/assets/magen-wallpaper.jpg",
     mediaAlt: { en: "Magen Wallpaper app artwork", ar: "صورة تطبيق Magen Wallpaper" }
   }
 ];
