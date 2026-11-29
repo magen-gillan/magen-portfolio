@@ -37,13 +37,25 @@
   <title>Magen Gillan — Independent Android Apps</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script defer src="projects.js"></script>
   <script defer src="app.js"></script>
   <script type="module" crossorigin src="./assets/index-CHCECiij.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-Avi7XSDC.css">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+   {"@type":"Question","name":"Are the Magen apps free","acceptedAnswer":{"@type":"Answer","text":"Yes. All four apps are open source and the latest APK for each one is published on GitHub Releases."}},
+   {"@type":"Question","name":"Where do I download the APK","acceptedAnswer":{"@type":"Answer","text":"Use the download button on each app card. It opens the latest public release on GitHub and picks the matching APK file."}},
+   {"@type":"Question","name":"Do the apps upload my files","acceptedAnswer":{"@type":"Answer","text":"The apps work with media and images stored on your phone. Magen Player plays local files without remote streaming, and Magen Wallpaper builds albums from your own folders without uploading your images."}},
+   {"@type":"Question","name":"Do the apps support Arabic","acceptedAnswer":{"@type":"Answer","text":"Yes. The site and the apps support Arabic and English, and Magen Audio includes full Arabic and right to left support."}},
+   {"@type":"Question","name":"Do the apps work without internet","acceptedAnswer":{"@type":"Answer","text":"Apps that work with your local library, such as Player, Audio and Wallpaper, are built for files on your device. Download needs internet to fetch media from supported sites."}},
+   {"@type":"Question","name":"How do I follow new releases","acceptedAnswer":{"@type":"Answer","text":"Watch the app repository on GitHub or check the releases section on this page, which reads the latest public release for each app."}}
+  ]}
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <div class="ambient ambient--top" aria-hidden="true"></div>
   <div class="ambient ambient--side" aria-hidden="true"></div>
   <div class="site-grid" aria-hidden="true"></div>
@@ -61,9 +73,11 @@
 
       <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
         <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#benefits" data-i18n="navBenefits">Benefits</a>
         <a href="#apps" data-i18n="navApps">Apps</a>
         <a href="#downloads" data-i18n="navStats">Downloads</a>
         <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
       </nav>
 
       <div class="header-actions">
@@ -75,24 +89,60 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero react-depth-hero shell" id="home" aria-label="Magen Gillan Depth Field">
+            <div class="landing-hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span><span data-i18n="heroEyebrow">INDEPENDENT MAKER · ANDROID STUDIO</span></p>
+        <h1 class="heading-1 landing-hero-title"><span data-i18n="landingTitleA">Android apps built for your phone,</span><br><span data-i18n="landingTitleB">not against it</span></h1>
+        <p class="body-2 landing-hero-lede" data-i18n="landingLede">Magen is a suite of four open source Android apps by Magen Gillan in Sudan. Play local video and music, download media, and manage wallpapers, with Arabic and English support.</p>
+        <div class="landing-hero-actions"><a class="button button--primary button-md" href="#apps"><span data-i18n="browseApps">Browse all apps</span><span class="button-arrow" aria-hidden="true">↗</span></a></div>
+        <p class="caption-2 landing-hero-proof"><span class="status-dot"></span><span data-i18n="landingProof">Open source on GitHub, with live APK download counts on this page</span></p>
+      </div>
       <div id="depthFieldReact"></div>
       <a class="scroll-cue" href="#apps" aria-label="Scroll to apps"><span class="scroll-line"></span><span data-i18n="scrollCue">SCROLL TO EXPLORE</span></a>
     </section>
 
-    <section class="apps-section shell section-pad" id="apps" aria-labelledby="appsTitle">
+        <section class="tagline-section shell" aria-label="Magen tagline">
+      <h2 class="heading-3 tagline-reveal" data-tagline data-i18n="taglineReveal">Good tools stay out of your way and let your phone feel like yours again</h2>
+    </section>
+
+    <section class="benefits-section shell section-pad" id="benefits" aria-labelledby="benefitsTitle">
       <div class="section-heading">
-        <div><p class="eyebrow"><span class="section-number">01 /</span> <span data-i18n="appsEyebrow">TOOLS FOR YOUR PHONE</span></p><h2 id="appsTitle" data-i18n="appsTitle">Meet the Magen apps.</h2></div>
+        <div><p class="eyebrow"><span class="section-number">01 /</span> <span data-i18n="benefitsEyebrow">WHY MAGEN</span></p><h2 class="heading-2" id="benefitsTitle" data-i18n="benefitsTitle">Built around your device</h2></div>
+        <p class="section-intro body-3" data-i18n="benefitsIntro">Four focused apps, one shared promise. Your files stay on your phone and every tool does one job well.</p>
+      </div>
+      <div class="benefits-grid">
+        <article class="benefit-card reveal"><h3 class="title-2" data-i18n="benefit1Title">Your files stay yours</h3><p class="body-3" data-i18n="benefit1Body">Player, Audio and Wallpaper work with media stored on your phone, without uploading your library to a server.</p></article>
+        <article class="benefit-card reveal"><h3 class="title-2" data-i18n="benefit2Title">Arabic and English, properly</h3><p class="body-3" data-i18n="benefit2Body">Full Arabic support with right to left layout where it matters, not a translated afterthought.</p></article>
+        <article class="benefit-card reveal"><h3 class="title-2" data-i18n="benefit3Title">Open source you can check</h3><p class="body-3" data-i18n="benefit3Body">Every app lives on GitHub. Read the code, follow releases, and download builds from the source.</p></article>
+        <article class="benefit-card reveal"><h3 class="title-2" data-i18n="benefit4Title">One job per app</h3><p class="body-3" data-i18n="benefit4Body">Video, downloads, music and wallpapers each get a focused app, so nothing feels bloated or confusing.</p></article>
+      </div>
+    </section>
+
+<section class="apps-section shell section-pad" id="apps" aria-labelledby="appsTitle">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="section-number">02 /</span> <span data-i18n="appsEyebrow">TOOLS FOR YOUR PHONE</span></p><h2 id="appsTitle" data-i18n="appsTitle">Meet the Magen apps.</h2></div>
         <p class="section-intro" data-i18n="appsIntro">Each one has a clear job: play your media, bring a download within reach, keep music organized, or make your favorite wallpapers feel alive.</p>
       </div>
       <div class="apps-toolbar"><span class="mono-label"><span class="status-dot"></span><span data-i18n="liveRelease">LATEST PUBLIC RELEASES</span></span><span class="mono-label" id="releaseStatus" aria-live="polite" data-i18n="releaseChecking">CHECKING GITHUB…</span></div>
       <div class="apps-grid" id="appsGrid" aria-live="polite"></div>
     </section>
 
-    <section class="download-stats-section shell section-pad" id="downloads" aria-labelledby="downloadStatsTitle">
+        <section class="how-section shell section-pad" id="start" aria-labelledby="howTitle">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="section-number">03 /</span> <span data-i18n="howEyebrow">GETTING STARTED</span></p><h2 class="heading-2" id="howTitle" data-i18n="howTitle">Start in three steps</h2></div>
+        <p class="section-intro body-3" data-i18n="howIntro">No account and no store listing to wait for. The latest build for each app is on GitHub Releases.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card reveal"><span class="caption-3 step-number">01</span><h3 class="title-2" data-i18n="step1Title">Pick your app</h3><p class="body-3" data-i18n="step1Body">Choose Player, Download, Audio or Wallpaper based on the job in front of you.</p></article>
+        <article class="step-card reveal"><span class="caption-3 step-number">02</span><h3 class="title-2" data-i18n="step2Title">Download the latest APK</h3><p class="body-3" data-i18n="step2Body">Use the download button on the app card. It reads the latest public release from GitHub.</p></article>
+        <article class="step-card reveal"><span class="caption-3 step-number">03</span><h3 class="title-2" data-i18n="step3Title">Start with your own library</h3><p class="body-3" data-i18n="step3Body">Open the app and point it at the video, music or images already on your phone.</p></article>
+      </div>
+    </section>
+
+<section class="download-stats-section shell section-pad" id="downloads" aria-labelledby="downloadStatsTitle">
       <div class="section-heading stats-section-heading">
-        <div><p class="eyebrow"><span class="section-number">02 /</span> <span data-i18n="statsEyebrow">GITHUB RELEASE METRICS</span></p><h2 id="downloadStatsTitle" data-i18n="statsTitle">Downloads, straight from GitHub.</h2><p class="section-intro stats-section-intro" data-i18n="statsIntro">An all-release count of APK file downloads across the four public repositories.</p></div>
+        <div><p class="eyebrow"><span class="section-number">04 /</span> <span data-i18n="statsEyebrow">GITHUB RELEASE METRICS</span></p><h2 id="downloadStatsTitle" data-i18n="statsTitle">Downloads, straight from GitHub.</h2><p class="section-intro stats-section-intro" data-i18n="statsIntro">An all-release count of APK file downloads across the four public repositories.</p></div>
         <div class="stats-summary"><span class="mono-label" data-i18n="statsTotalLabel">TOTAL APK DOWNLOADS</span><strong id="downloadStatsTotal">—</strong><span class="stats-summary-detail" data-i18n="statsSummaryDetail">Combined across all four apps</span></div>
       </div>
       <div class="apps-toolbar stats-toolbar"><span class="mono-label"><span class="status-dot"></span><span data-i18n="statsSourceLabel">GITHUB RELEASE APK COUNTS</span></span><span class="mono-label" id="downloadStatsStatus" aria-live="polite" data-i18n="statsChecking">CHECKING GITHUB…</span></div>
@@ -103,13 +153,20 @@
     <section class="manifesto-section" id="about" aria-labelledby="aboutTitle">
       <div class="manifesto-glow" aria-hidden="true"></div>
       <div class="shell manifesto-grid">
-        <div class="manifesto-label"><span class="section-number">03 /</span><span data-i18n="aboutEyebrow">A NOTE FROM THE MAKER</span></div>
+        <div class="manifesto-label"><span class="section-number">05 /</span><span data-i18n="aboutEyebrow">A NOTE FROM THE MAKER</span></div>
         <div class="manifesto-copy"><h2 id="aboutTitle" data-i18n="aboutTitle">Technology should feel useful, calm, and a little bit delightful.</h2><p data-i18n="aboutBody">Magen is an independent collection of Android projects built around a simple idea: thoughtful software can make everyday things easier without getting in the way. Alisha is the friendly face that connects them.</p><a class="text-link" href="https://github.com/magen-gillan" target="_blank" rel="noreferrer"><span data-i18n="moreOnGithub">More of the work on GitHub</span><span aria-hidden="true">↗</span></a></div>
       <div class="maker-card"><img class="maker-avatar" src="./assets/magen-mark-738YAf6T.jpg" alt="Magen Gillan mark" loading="lazy"><div><span class="mono-label" data-i18n="makerLabel">THE PERSON BEHIND MAGEN</span><strong>Magen Gillan</strong><a href="https://github.com/magen-gillan" target="_blank" rel="noreferrer">@magen-gillan <span aria-hidden="true">↗</span></a></div><span class="maker-mark" aria-hidden="true">M</span></div>
       </div>
     </section>
 
-    <section class="closing-section shell">
+        <section class="faq-section shell section-pad" id="faq" aria-labelledby="faqTitle">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="section-number">06 /</span> <span data-i18n="faqEyebrow">QUESTIONS</span></p><h2 class="heading-2" id="faqTitle" data-i18n="faqTitle">Questions, answered plainly</h2></div>
+      </div>
+      <div class="faq-list"><details class="faq-item reveal"><summary class="title-3" data-i18n="faq1Q">Are the Magen apps free</summary><p class="body-3" data-i18n="faq1A"></p></details><details class="faq-item reveal"><summary class="title-3" data-i18n="faq2Q">Where do I download the APK</summary><p class="body-3" data-i18n="faq2A"></p></details><details class="faq-item reveal"><summary class="title-3" data-i18n="faq3Q">Do the apps upload my files</summary><p class="body-3" data-i18n="faq3A"></p></details><details class="faq-item reveal"><summary class="title-3" data-i18n="faq4Q">Do the apps support Arabic</summary><p class="body-3" data-i18n="faq4A"></p></details><details class="faq-item reveal"><summary class="title-3" data-i18n="faq5Q">Do the apps work without internet</summary><p class="body-3" data-i18n="faq5A"></p></details><details class="faq-item reveal"><summary class="title-3" data-i18n="faq6Q">How do I follow new releases</summary><p class="body-3" data-i18n="faq6A"></p></details></div>
+    </section>
+
+<section class="closing-section shell">
       <div class="closing-line"></div><p class="eyebrow"><span class="status-dot"></span><span data-i18n="closingEyebrow">BUILT IN THE OPEN</span></p><h2 data-i18n="closingTitle">Find your next favorite tool.</h2><p class="closing-copy" data-i18n="closingBody">All four apps are open source. Explore the code, read what’s new, or download the latest release.</p><a class="button button--primary" href="#apps"><span data-i18n="browseApps">Browse all apps</span><span class="button-arrow" aria-hidden="true">↗</span></a>
     </section>
   </main>

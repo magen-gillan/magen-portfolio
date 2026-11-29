@@ -23,7 +23,7 @@ function MagenDepthField() {
       subtitle=""
       buttonText=""
       secondaryButtonText=""
-      fontFamily="'Plus Jakarta Sans', 'Inter Variable', sans-serif"
+      fontFamily="'Manrope', 'Noto Sans Arabic', sans-serif"
       background="#cabebe"
       color="#262f09"
       fontSize="clamp(2rem, 5.5cqw, 5rem)"
