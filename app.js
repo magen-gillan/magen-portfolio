@@ -3,6 +3,27 @@
   const COPY = {
     en: {
       navHome: "Home", navApps: "Apps", navStats: "Downloads", navAbout: "About",
+      navBenefits: "Benefits", navFaq: "FAQ",
+      landingTitleA: "Android apps built for your phone,", landingTitleB: "not against it",
+      landingLede: "Magen is a suite of four open source Android apps by Magen Gillan in Sudan. Play local video and music, download media, and manage wallpapers, with Arabic and English support.",
+      landingProof: "Open source on GitHub, with live APK download counts on this page",
+      taglineReveal: "Good tools stay out of your way and let your phone feel like yours again",
+      benefitsEyebrow: "WHY MAGEN", benefitsTitle: "Built around your device", benefitsIntro: "Four focused apps, one shared promise. Your files stay on your phone and every tool does one job well.",
+      benefit1Title: "Your files stay yours", benefit1Body: "Player, Audio and Wallpaper work with media stored on your phone, without uploading your library to a server.",
+      benefit2Title: "Arabic and English, properly", benefit2Body: "Full Arabic support with right to left layout where it matters, not a translated afterthought.",
+      benefit3Title: "Open source you can check", benefit3Body: "Every app lives on GitHub. Read the code, follow releases, and download builds from the source.",
+      benefit4Title: "One job per app", benefit4Body: "Video, downloads, music and wallpapers each get a focused app, so nothing feels bloated or confusing.",
+      howEyebrow: "GETTING STARTED", howTitle: "Start in three steps", howIntro: "No account and no store listing to wait for. The latest build for each app is on GitHub Releases.",
+      step1Title: "Pick your app", step1Body: "Choose Player, Download, Audio or Wallpaper based on the job in front of you.",
+      step2Title: "Download the latest APK", step2Body: "Use the download button on the app card. It reads the latest public release from GitHub.",
+      step3Title: "Start with your own library", step3Body: "Open the app and point it at the video, music or images already on your phone.",
+      faqEyebrow: "QUESTIONS", faqTitle: "Questions, answered plainly",
+      faq1Q: "Are the Magen apps free", faq1A: "Yes. All four apps are open source and the latest APK for each one is published on GitHub Releases.",
+      faq2Q: "Where do I download the APK", faq2A: "Use the download button on each app card. It opens the latest public release on GitHub and picks the matching APK file.",
+      faq3Q: "Do the apps upload my files", faq3A: "The apps work with media and images stored on your phone. Magen Player plays local files without remote streaming, and Magen Wallpaper builds albums from your own folders without uploading your images.",
+      faq4Q: "Do the apps support Arabic", faq4A: "Yes. The site and the apps support Arabic and English, and Magen Audio includes full Arabic and right to left support.",
+      faq5Q: "Do the apps work without internet", faq5A: "Apps that work with your local library, such as Player, Audio and Wallpaper, are built for files on your device. Download needs internet to fetch media from supported sites.",
+      faq6Q: "How do I follow new releases", faq6A: "Watch the app repository on GitHub or check the releases section on this page, which reads the latest public release for each app.",
       heroEyebrow: "INDEPENDENT MAKER · ANDROID STUDIO", heroTitleA: "Small ideas.", heroTitleB: "Thoughtfully built.",
       heroLede: "I make useful Android tools that feel a little more human — shaped by curiosity, careful details, and the people who use them.",
       exploreApps: "Explore the apps", githubProfile: "Visit GitHub", heroFootnote: "A focused collection of tools for everyday Android.",
@@ -14,7 +35,7 @@
       statsTotalLabel: "TOTAL APK DOWNLOADS", statsSummaryDetail: "Combined across all four apps", statsSourceLabel: "GITHUB RELEASE APK COUNTS", statsChecking: "CHECKING GITHUB…", statsLive: "LIVE FROM GITHUB", statsSaved: "SHOWING SAVED COUNTS", statsPartial: "PARTIAL GITHUB DATA", statsUnavailable: "GITHUB DATA UNAVAILABLE",
       statsDownloadLabel: "APK file downloads", statsNoData: "Download counts are temporarily unavailable.", statsOpenRepo: "View repository", statsFootnote: "Counts sum GitHub's download_count for every APK file attached to public releases. Separate APK variants have separate counters. These are file downloads, not unique people, app installs or active users. Values are cached in this browser for 30 minutes to stay within GitHub's public API limits.",
       liveRelease: "LATEST PUBLIC RELEASES", releaseChecking: "CHECKING GITHUB…", releaseLive: "LIVE FROM GITHUB", releaseFallback: "SHOWING SAVED RELEASE INFO",
-      downloadLatest: "Download latest APK", sourceCode: "Source", details: "Details", allReleases: "All releases", appNumber: "APP",
+      downloadLatest: "Download latest version", sourceCode: "Source", details: "Details", allReleases: "All releases", appNumber: "APP",
       detailHighlights: "WHAT IT DOES WELL", screenshotsPending: "PROVIDED APP VISUAL", screenshotsPendingLong: "The supplied visual is shown here as part of this app's identity.", appIconAlt: "App icon", mediaLabel: "APP VISUAL", techLabel: "BUILT WITH",
       aboutEyebrow: "A NOTE FROM THE MAKER", aboutTitle: "Technology should feel useful, calm, and a little bit delightful.",
       aboutBody: "Magen is an independent collection of Android projects built around a simple idea: thoughtful software can make everyday things easier without getting in the way. Alisha is the friendly face that connects them.",
@@ -22,12 +43,33 @@
       closingTitle: "Find your next favorite tool.", closingBody: "All four apps are open source. Explore the code, read what’s new, or download the latest release.",
       browseApps: "Browse all apps", footerNote: "Made with intention. Shared in the open.",
       languageSwitch: "عربي", languageAria: "Switch to Arabic", themeLight: "Switch to light theme", themeDark: "Switch to dark theme",
-      menuOpen: "Open navigation", menuClose: "Close navigation", closeDetails: "Close details", downloadAlt: "Download latest APK",
+      menuOpen: "Open navigation", menuClose: "Close navigation", closeDetails: "Close details", downloadAlt: "Download latest version",
       releaseLabel: "LATEST", apiUnavailable: "Live release info is temporarily unavailable. Showing the latest saved links.",
       mediaLabel: "ALISHA / MAGEN GUIDE"
     },
     ar: {
       navHome: "الرئيسية", navApps: "التطبيقات", navStats: "التنزيلات", navAbout: "عن Magen",
+      navBenefits: "المزايا", navFaq: "الأسئلة",
+      landingTitleA: "تطبيقات أندرويد مبنية لهاتفك،", landingTitleB: "لا ضده",
+      landingLede: "Magen مجموعة من أربعة تطبيقات أندرويد مفتوحة المصدر من Magen Gillan في السودان. شغّل الفيديو والموسيقى المحلية، ونزّل الوسائط، وأدر خلفياتك، بدعم للعربية والإنجليزية.",
+      landingProof: "مفتوحة المصدر على GitHub، مع أعداد تنزيل حية لملفات APK في هذه الصفحة",
+      taglineReveal: "الأدوات الجيدة لا تقف في طريقك وتجعل هاتفك يعود ملكًا لك من جديد",
+      benefitsEyebrow: "لماذا Magen", benefitsTitle: "مبنية حول جهازك", benefitsIntro: "أربعة تطبيقات مركزة ووعد واحد مشترك. ملفاتك تبقى على هاتفك وكل أداة تؤدي مهمة واحدة بإتقان.",
+      benefit1Title: "ملفاتك تبقى لك", benefit1Body: "تعمل تطبيقات Player وAudio وWallpaper مع الوسائط المخزنة على هاتفك، دون رفع مكتبتك إلى أي خادم.",
+      benefit2Title: "العربية والإنجليزية كما ينبغي", benefit2Body: "دعم كامل للعربية مع اتجاه من اليمين إلى اليسار حيث يهم الأمر، وليس ترجمة لاحقة.",
+      benefit3Title: "مفتوحة المصدر ويمكنك التحقق", benefit3Body: "كل تطبيق موجود على GitHub. اقرأ الشيفرة، وتابع الإصدارات، ونزّل النسخ من المصدر.",
+      benefit4Title: "مهمة واحدة لكل تطبيق", benefit4Body: "لكل من الفيديو والتنزيل والموسيقى والخلفيات تطبيق مركز، فلا شيء يبدو مزدحمًا أو مربكًا.",
+      howEyebrow: "البدء", howTitle: "ابدأ في ثلاث خطوات", howIntro: "لا حساب ولا انتظار لقائمة متجر. أحدث نسخة لكل تطبيق موجودة في GitHub Releases.",
+      step1Title: "اختر تطبيقك", step1Body: "اختر Player أو Download أو Audio أو Wallpaper حسب المهمة أمامك.",
+      step2Title: "نزّل أحدث APK", step2Body: "استخدم زر التنزيل في بطاقة التطبيق. يقرأ أحدث إصدار عام من GitHub.",
+      step3Title: "ابدأ بمكتبتك الخاصة", step3Body: "افتح التطبيق ووجّهه إلى الفيديو أو الموسيقى أو الصور الموجودة أصلًا على هاتفك.",
+      faqEyebrow: "أسئلة", faqTitle: "أسئلة بإجابات واضحة",
+      faq1Q: "هل تطبيقات Magen مجانية", faq1A: "نعم. التطبيقات الأربعة مفتوحة المصدر وأحدث APK لكل منها منشور في GitHub Releases.",
+      faq2Q: "من أين أنزّل ملف APK", faq2A: "استخدم زر التنزيل في بطاقة كل تطبيق. يفتح أحدث إصدار عام على GitHub ويختار ملف APK المناسب.",
+      faq3Q: "هل ترفع التطبيقات ملفاتي", faq3A: "تعمل التطبيقات مع الوسائط والصور المخزنة على هاتفك. يشغّل Magen Player الملفات المحلية دون بث خارجي، ويبني Magen Wallpaper الألبومات من مجلداتك دون رفع صورك.",
+      faq4Q: "هل تدعم التطبيقات العربية", faq4A: "نعم. يدعم الموقع والتطبيقات العربية والإنجليزية، ويتضمن Magen Audio دعمًا كاملًا للعربية واتجاه الكتابة من اليمين إلى اليسار.",
+      faq5Q: "هل تعمل التطبيقات دون إنترنت", faq5A: "التطبيقات التي تعمل مع مكتبتك المحلية مثل Player وAudio وWallpaper مبنية لملفات جهازك. أما Download فيحتاج إلى الإنترنت لجلب الوسائط من المواقع المدعومة.",
+      faq6Q: "كيف أتابع الإصدارات الجديدة", faq6A: "تابع مستودع التطبيق على GitHub أو راجع قسم الإصدارات في هذه الصفحة، فهو يقرأ أحدث إصدار عام لكل تطبيق.",
       heroEyebrow: "صانع مستقل · تطبيقات أندرويد", heroTitleA: "أفكار صغيرة.", heroTitleB: "تنفيذ بعناية.",
       heroLede: "أصنع أدوات أندرويد مفيدة وقريبة من الناس، بتصميمها بدافع الفضول والاهتمام بالتفاصيل ومن يستخدمها.",
       exploreApps: "اكتشف التطبيقات", githubProfile: "GitHub", heroFootnote: "مجموعة مركزة من الأدوات اليومية لأندرويد.",
@@ -39,7 +81,7 @@
       statsTotalLabel: "إجمالي تنزيلات ملفات APK", statsSummaryDetail: "مجموع التطبيقات الأربعة", statsSourceLabel: "عدادات ملفات APK في GitHub Releases", statsChecking: "جارٍ التحقق من GitHub…", statsLive: "مباشر من GitHub", statsSaved: "عرض أعداد محفوظة", statsPartial: "بيانات GitHub جزئية", statsUnavailable: "بيانات GitHub غير متاحة",
       statsDownloadLabel: "تنزيلات ملفات APK", statsNoData: "تعذر جلب عدادات التنزيل مؤقتًا.", statsOpenRepo: "فتح المستودع", statsFootnote: "تجمع الأرقام download_count الذي يعرضه GitHub لكل ملفات APK المرفقة بالإصدارات العامة. لكل ملف أو نسخة بديلة عداد مستقل. هذه تنزيلات للملفات وليست عدد الأشخاص أو التثبيتات أو المستخدمين النشطين. تحفظ القيم في هذا المتصفح 30 دقيقة لمراعاة حدود واجهة GitHub العامة.",
       liveRelease: "أحدث الإصدارات العامة", releaseChecking: "جارٍ التحقق من GitHub…", releaseLive: "مباشر من GitHub", releaseFallback: "عرض بيانات الإصدار المحفوظة",
-      downloadLatest: "تنزيل أحدث APK", sourceCode: "المصدر", details: "التفاصيل", allReleases: "كل الإصدارات", appNumber: "تطبيق",
+      downloadLatest: "تنزيل أحدث إصدار", sourceCode: "المصدر", details: "التفاصيل", allReleases: "كل الإصدارات", appNumber: "تطبيق",
       detailHighlights: "أبرز ما يقدمه", screenshotsPending: "الصورة المرفقة للتطبيق", screenshotsPendingLong: "تظهر الصورة المرفقة هنا كجزء من هوية هذا التطبيق.", appIconAlt: "أيقونة التطبيق", mediaLabel: "صورة التطبيق", techLabel: "مبني باستخدام",
       aboutEyebrow: "ملاحظة من المطوّر", aboutTitle: "ينبغي أن تكون التقنية مفيدة وهادئة، وفيها لمسة من المتعة.",
       aboutBody: "Magen مجموعة مستقلة من مشاريع أندرويد تقوم على فكرة بسيطة: يمكن للبرمجيات المدروسة أن تسهّل تفاصيل يومك دون أن تقف في طريقك. وأليشا هي الوجه الودود الذي يجمع هذه التطبيقات.",
@@ -47,7 +89,7 @@
       closingTitle: "اكتشف أداتك التالية.", closingBody: "التطبيقات الأربعة مفتوحة المصدر. تصفح الشيفرة، واكتشف الجديد، أو نزّل أحدث إصدار.",
       browseApps: "تصفح التطبيقات", footerNote: "صُنع بعناية، ومتاح للجميع.",
       languageSwitch: "EN", languageAria: "Switch to English", themeLight: "التبديل إلى المظهر الفاتح", themeDark: "التبديل إلى المظهر الداكن",
-      menuOpen: "فتح قائمة التنقل", menuClose: "إغلاق قائمة التنقل", closeDetails: "إغلاق التفاصيل", downloadAlt: "تنزيل أحدث APK",
+      menuOpen: "فتح قائمة التنقل", menuClose: "إغلاق قائمة التنقل", closeDetails: "إغلاق التفاصيل", downloadAlt: "تنزيل أحدث إصدار",
       releaseLabel: "الأحدث", apiUnavailable: "تعذر جلب بيانات الإصدار مؤقتًا. تظهر روابط أحدث إصدار محفوظة.",
       mediaLabel: "أليشا / دليلة MAGEN"
     }
@@ -293,7 +335,28 @@
     renderApps();
     renderDownloadStats();
     if (state.dialogId) { const app = appList.find((item) => item.id === state.dialogId); if (app) renderDialog(app); }
+    initTagline();
     if (persist) { try { localStorage.setItem("magen-lang", state.lang); } catch { /* ignore unavailable storage */ } }
+  }
+
+  let taglineObserver = null;
+  function initTagline() {
+    const el = $("[data-tagline]");
+    if (!el) return;
+    if (taglineObserver) { taglineObserver.disconnect(); taglineObserver = null; }
+    const words = el.textContent.trim().split(/\s+/).filter(Boolean);
+    el.innerHTML = words.map((w) => `<span class="tagline-word">${esc(w)}</span>`).join(" ");
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced || !("IntersectionObserver" in window)) { el.classList.add("is-complete"); return; }
+    const observer = new IntersectionObserver((entries, instance) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        el.querySelectorAll(".tagline-word").forEach((word, i) => { setTimeout(() => word.classList.add("is-active"), i * 60); });
+        instance.unobserve(entry.target);
+      });
+    }, { threshold: .35 });
+    taglineObserver = observer;
+    observer.observe(el);
   }
   function applyTheme(theme, persist = true) {
     state.theme = theme === "light" ? "light" : "dark";
