@@ -35,7 +35,7 @@
       statsTotalLabel: "TOTAL APK DOWNLOADS", statsSummaryDetail: "Combined across all four apps", statsSourceLabel: "GITHUB RELEASE APK COUNTS", statsChecking: "CHECKING GITHUB…", statsLive: "LIVE FROM GITHUB", statsSaved: "SHOWING SAVED COUNTS", statsPartial: "PARTIAL GITHUB DATA", statsUnavailable: "GITHUB DATA UNAVAILABLE",
       statsDownloadLabel: "APK file downloads", statsNoData: "Download counts are temporarily unavailable.", statsOpenRepo: "View repository", statsFootnote: "Counts sum GitHub's download_count for every APK file attached to public releases. Separate APK variants have separate counters. These are file downloads, not unique people, app installs or active users. Values are cached in this browser for 30 minutes to stay within GitHub's public API limits.",
       liveRelease: "LATEST PUBLIC RELEASES", releaseChecking: "CHECKING GITHUB…", releaseLive: "LIVE FROM GITHUB", releaseFallback: "SHOWING SAVED RELEASE INFO",
-      downloadLatest: "Download latest APK", sourceCode: "Source", details: "Details", allReleases: "All releases", appNumber: "APP",
+      downloadLatest: "Download latest version", sourceCode: "Source", details: "Details", allReleases: "All releases", appNumber: "APP",
       detailHighlights: "WHAT IT DOES WELL", screenshotsPending: "PROVIDED APP VISUAL", screenshotsPendingLong: "The supplied visual is shown here as part of this app's identity.", appIconAlt: "App icon", mediaLabel: "APP VISUAL", techLabel: "BUILT WITH",
       aboutEyebrow: "A NOTE FROM THE MAKER", aboutTitle: "Technology should feel useful, calm, and a little bit delightful.",
       aboutBody: "Magen is an independent collection of Android projects built around a simple idea: thoughtful software can make everyday things easier without getting in the way. Alisha is the friendly face that connects them.",
@@ -43,7 +43,7 @@
       closingTitle: "Find your next favorite tool.", closingBody: "All four apps are open source. Explore the code, read what’s new, or download the latest release.",
       browseApps: "Browse all apps", footerNote: "Made with intention. Shared in the open.",
       languageSwitch: "عربي", languageAria: "Switch to Arabic", themeLight: "Switch to light theme", themeDark: "Switch to dark theme",
-      menuOpen: "Open navigation", menuClose: "Close navigation", closeDetails: "Close details", downloadAlt: "Download latest APK",
+      menuOpen: "Open navigation", menuClose: "Close navigation", closeDetails: "Close details", downloadAlt: "Download latest version",
       releaseLabel: "LATEST", apiUnavailable: "Live release info is temporarily unavailable. Showing the latest saved links.",
       mediaLabel: "ALISHA / MAGEN GUIDE"
     },
@@ -81,7 +81,7 @@
       statsTotalLabel: "إجمالي تنزيلات ملفات APK", statsSummaryDetail: "مجموع التطبيقات الأربعة", statsSourceLabel: "عدادات ملفات APK في GitHub Releases", statsChecking: "جارٍ التحقق من GitHub…", statsLive: "مباشر من GitHub", statsSaved: "عرض أعداد محفوظة", statsPartial: "بيانات GitHub جزئية", statsUnavailable: "بيانات GitHub غير متاحة",
       statsDownloadLabel: "تنزيلات ملفات APK", statsNoData: "تعذر جلب عدادات التنزيل مؤقتًا.", statsOpenRepo: "فتح المستودع", statsFootnote: "تجمع الأرقام download_count الذي يعرضه GitHub لكل ملفات APK المرفقة بالإصدارات العامة. لكل ملف أو نسخة بديلة عداد مستقل. هذه تنزيلات للملفات وليست عدد الأشخاص أو التثبيتات أو المستخدمين النشطين. تحفظ القيم في هذا المتصفح 30 دقيقة لمراعاة حدود واجهة GitHub العامة.",
       liveRelease: "أحدث الإصدارات العامة", releaseChecking: "جارٍ التحقق من GitHub…", releaseLive: "مباشر من GitHub", releaseFallback: "عرض بيانات الإصدار المحفوظة",
-      downloadLatest: "تنزيل أحدث APK", sourceCode: "المصدر", details: "التفاصيل", allReleases: "كل الإصدارات", appNumber: "تطبيق",
+      downloadLatest: "تنزيل أحدث إصدار", sourceCode: "المصدر", details: "التفاصيل", allReleases: "كل الإصدارات", appNumber: "تطبيق",
       detailHighlights: "أبرز ما يقدمه", screenshotsPending: "الصورة المرفقة للتطبيق", screenshotsPendingLong: "تظهر الصورة المرفقة هنا كجزء من هوية هذا التطبيق.", appIconAlt: "أيقونة التطبيق", mediaLabel: "صورة التطبيق", techLabel: "مبني باستخدام",
       aboutEyebrow: "ملاحظة من المطوّر", aboutTitle: "ينبغي أن تكون التقنية مفيدة وهادئة، وفيها لمسة من المتعة.",
       aboutBody: "Magen مجموعة مستقلة من مشاريع أندرويد تقوم على فكرة بسيطة: يمكن للبرمجيات المدروسة أن تسهّل تفاصيل يومك دون أن تقف في طريقك. وأليشا هي الوجه الودود الذي يجمع هذه التطبيقات.",
@@ -89,7 +89,7 @@
       closingTitle: "اكتشف أداتك التالية.", closingBody: "التطبيقات الأربعة مفتوحة المصدر. تصفح الشيفرة، واكتشف الجديد، أو نزّل أحدث إصدار.",
       browseApps: "تصفح التطبيقات", footerNote: "صُنع بعناية، ومتاح للجميع.",
       languageSwitch: "EN", languageAria: "Switch to English", themeLight: "التبديل إلى المظهر الفاتح", themeDark: "التبديل إلى المظهر الداكن",
-      menuOpen: "فتح قائمة التنقل", menuClose: "إغلاق قائمة التنقل", closeDetails: "إغلاق التفاصيل", downloadAlt: "تنزيل أحدث APK",
+      menuOpen: "فتح قائمة التنقل", menuClose: "إغلاق قائمة التنقل", closeDetails: "إغلاق التفاصيل", downloadAlt: "تنزيل أحدث إصدار",
       releaseLabel: "الأحدث", apiUnavailable: "تعذر جلب بيانات الإصدار مؤقتًا. تظهر روابط أحدث إصدار محفوظة.",
       mediaLabel: "أليشا / دليلة MAGEN"
     }
