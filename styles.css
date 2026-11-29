@@ -412,3 +412,17 @@ body.light .landing-hero-title { background: linear-gradient(to right, #000000, 
 
 .brand-mark { overflow: hidden; padding: 0; background: #ffffff; }
 .brand-mark img { width: 100%; height: 100%; display: block; object-fit: cover; }
+
+/* Depth field hero stage (vanilla, replaces the React DepthField) */
+.depth-field-stage { position: relative; min-height: 575px; isolation: isolate; }
+.depth-layer { position: absolute; will-change: transform; }
+.depth-layer img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 24px; box-shadow: 0 24px 60px rgba(0, 0, 0, .35); animation: depth-float 7s cubic-bezier(0.22, 1, 0.36, 1) infinite alternate; }
+.depth-layer--back { width: 46%; aspect-ratio: 1; top: 4%; inset-inline-end: 38%; opacity: .55; z-index: 1; }
+.depth-layer--back img { animation-delay: -3s; }
+.depth-layer--mid { width: 52%; aspect-ratio: 1; bottom: 2%; inset-inline-start: 2%; z-index: 2; }
+.depth-layer--mid img { animation-delay: -1.5s; }
+.depth-layer--front { width: 58%; aspect-ratio: 4 / 5; top: 9%; inset-inline-end: 0; z-index: 3; }
+@keyframes depth-float { from { transform: translateY(-6px); } to { transform: translateY(8px); } }
+@media (max-width: 900px) { .depth-field-stage { min-height: 500px; } }
+@media (max-width: 680px) { .depth-field-stage { min-height: 400px; margin-top: 12px; } }
+@media (prefers-reduced-motion: reduce) { .depth-layer img { animation: none; } }
