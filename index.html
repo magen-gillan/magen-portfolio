@@ -17,7 +17,8 @@
       window.MAGEN_INITIAL_LANGUAGE = language;
     })();
   </script>
-  <meta name="theme-color" content="#07111d">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07111d">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#eef4f8">
   <meta name="description" content="Magen Gillan — independent Android apps, thoughtfully built. Meet Alisha and explore Magen Player, Download, Audio and Wallpaper.">
   <meta property="og:title" content="Magen Gillan — Independent Android Apps">
   <meta property="og:description" content="A small suite of Android tools, built with care. Meet Alisha and explore the Magen apps.">
@@ -79,7 +80,7 @@
       </nav>
 
       <div class="header-actions">
-        <button class="icon-button mode-toggle" id="modeToggle" type="button" aria-label="Switch color theme" title="Switch color theme">
+        <button class="icon-button mode-toggle" id="modeToggle" type="button" aria-label="Switch to light theme" title="Switch to light theme">
           <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
         </button>
         <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch to Arabic">عربي <span aria-hidden="true">↗</span></button>
@@ -96,7 +97,11 @@
         <div class="landing-hero-actions"><a class="button button--primary button-md" href="#apps"><span data-i18n="browseApps">Browse all apps</span><span class="button-arrow" aria-hidden="true">↗</span></a></div>
         <p class="caption-2 landing-hero-proof"><span class="status-dot"></span><span data-i18n="landingProof">Open source on GitHub, with live download counts on this page</span></p>
       </div>
-      <div id="depthFieldReact"></div>
+      <div id="depthFieldReact" class="depth-field-stage" aria-hidden="true">
+        <div class="depth-layer depth-layer--back" data-depth="8"><img src="public/assets/magen-wallpaper.jpg" alt=""></div>
+        <div class="depth-layer depth-layer--mid" data-depth="16"><img src="public/assets/magen-player.jpg" alt=""></div>
+        <div class="depth-layer depth-layer--front" data-depth="26"><img src="public/assets/alisha-poster.webp" alt=""></div>
+      </div>
       <a class="scroll-cue" href="#apps" aria-label="Scroll to apps"><span class="scroll-line"></span><span data-i18n="scrollCue">SCROLL TO EXPLORE</span></a>
     </section>
 
@@ -123,7 +128,7 @@
         <p class="section-intro" data-i18n="appsIntro">Each one has a clear job: play your media, bring a download within reach, keep music organized, or make your favorite wallpapers feel alive.</p>
       </div>
       <div class="apps-toolbar"><span class="mono-label"><span class="status-dot"></span><span data-i18n="liveRelease">LATEST PUBLIC RELEASES</span></span><span class="mono-label" id="releaseStatus" aria-live="polite" data-i18n="releaseChecking">CHECKING GITHUB…</span></div>
-      <div class="apps-grid" id="appsGrid" aria-live="polite"></div>
+      <div class="apps-grid" id="appsGrid"></div>
     </section>
 
         <section class="how-section shell section-pad" id="start" aria-labelledby="howTitle">
@@ -144,7 +149,7 @@
         <div class="stats-summary"><span class="mono-label" data-i18n="statsTotalLabel">TOTAL APK DOWNLOADS</span><strong id="downloadStatsTotal">—</strong><span class="stats-summary-detail" data-i18n="statsSummaryDetail">Combined across all four apps</span></div>
       </div>
       <div class="apps-toolbar stats-toolbar"><span class="mono-label"><span class="status-dot"></span><span data-i18n="statsSourceLabel">GITHUB RELEASE APK COUNTS</span></span><span class="mono-label" id="downloadStatsStatus" aria-live="polite" data-i18n="statsChecking">CHECKING GITHUB…</span></div>
-      <div class="download-stats-grid" id="downloadStatsGrid" aria-live="polite"></div>
+      <div class="download-stats-grid" id="downloadStatsGrid"></div>
       <p class="stats-footnote" data-i18n="statsFootnote">Counts sum GitHub's download_count for every APK file attached to public releases. Separate APK variants have separate counters. These are file downloads, not unique people, app installs or active users.</p>
     </section>
 
@@ -161,7 +166,7 @@
       <div class="section-heading">
         <div><p class="eyebrow"><span class="section-number">06 /</span> <span data-i18n="faqEyebrow">QUESTIONS</span></p><h2 class="heading-2" id="faqTitle" data-i18n="faqTitle">Questions, answered plainly</h2></div>
       </div>
-      <div class="faq-list"><details class="faq-item reveal"><summary class="title-3" data-i18n="faq1Q">Are the Magen apps free</summary><p class="body-3" data-i18n="faq1A"></p></details><details class="faq-item reveal"><summary class="title-3" data-i18n="faq2Q">Where do I download the latest version</summary><p class="body-3" data-i18n="faq2A"></p></details><details class="faq-item reveal"><summary class="title-3" data-i18n="faq3Q">Do the apps upload my files</summary><p class="body-3" data-i18n="faq3A"></p></details><details class="faq-item reveal"><summary class="title-3" data-i18n="faq4Q">Do the apps support Arabic</summary><p class="body-3" data-i18n="faq4A"></p></details><details class="faq-item reveal"><summary class="title-3" data-i18n="faq5Q">Do the apps work without internet</summary><p class="body-3" data-i18n="faq5A"></p></details><details class="faq-item reveal"><summary class="title-3" data-i18n="faq6Q">How do I follow new releases</summary><p class="body-3" data-i18n="faq6A"></p></details></div>
+      <div class="faq-list"><details class="faq-item reveal"><summary class="title-3" data-i18n="faq1Q">Are the Magen apps free</summary><p class="body-3" data-i18n="faq1A">Yes. All four apps are open source and the latest version of each one is published on GitHub Releases.</p></details><details class="faq-item reveal"><summary class="title-3" data-i18n="faq2Q">Where do I download the latest version</summary><p class="body-3" data-i18n="faq2A">Use the download button on each app card. It opens the latest public release on GitHub and picks the matching install file.</p></details><details class="faq-item reveal"><summary class="title-3" data-i18n="faq3Q">Do the apps upload my files</summary><p class="body-3" data-i18n="faq3A">The apps work with media and images stored on your phone. Magen Player plays local files without remote streaming, and Magen Wallpaper builds albums from your own folders without uploading your images.</p></details><details class="faq-item reveal"><summary class="title-3" data-i18n="faq4Q">Do the apps support Arabic</summary><p class="body-3" data-i18n="faq4A">Yes. The site and the apps support Arabic and English, and Magen Audio includes full Arabic and right to left support.</p></details><details class="faq-item reveal"><summary class="title-3" data-i18n="faq5Q">Do the apps work without internet</summary><p class="body-3" data-i18n="faq5A">Apps that work with your local library, such as Player, Audio and Wallpaper, are built for files on your device. Download needs internet to fetch media from supported sites.</p></details><details class="faq-item reveal"><summary class="title-3" data-i18n="faq6Q">How do I follow new releases</summary><p class="body-3" data-i18n="faq6A">Watch the app repository on GitHub or check the releases section on this page, which reads the latest public release for each app.</p></details></div>
     </section>
 
 <section class="closing-section shell">
@@ -172,6 +177,5 @@
   <footer class="site-footer"><div class="shell footer-inner"><a class="brand brand--footer" href="#home"><span class="brand-mark"><img src="./assets/magen-logo.svg" alt="Magen Gillan logo"></span><span class="brand-type"><strong>MAGEN</strong><span>GILLAN / 01</span></span></a><span class="footer-note" data-i18n="footerNote">Made with intention. Shared in the open.</span><span class="footer-copy">© <span id="yearNow"></span> Magen Gillan</span></div></footer>
 
   <dialog class="app-dialog" id="appDialog" aria-labelledby="dialogTitle"><div class="dialog-shell"><button class="dialog-close icon-button" id="dialogClose" type="button" aria-label="Close details"><span aria-hidden="true">×</span></button><div id="dialogContent"></div></div></dialog>
-  <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>
