@@ -339,9 +339,11 @@
     if (persist) { try { localStorage.setItem("magen-lang", state.lang); } catch { /* ignore unavailable storage */ } }
   }
 
+  let taglineObserver = null;
   function initTagline() {
     const el = $("[data-tagline]");
     if (!el) return;
+    if (taglineObserver) { taglineObserver.disconnect(); taglineObserver = null; }
     const words = el.textContent.trim().split(/\s+/).filter(Boolean);
     el.innerHTML = words.map((w) => `<span class="tagline-word">${esc(w)}</span>`).join(" ");
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -353,6 +355,7 @@
         instance.unobserve(entry.target);
       });
     }, { threshold: .35 });
+    taglineObserver = observer;
     observer.observe(el);
   }
   function applyTheme(theme, persist = true) {
