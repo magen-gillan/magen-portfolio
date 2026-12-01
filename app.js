@@ -365,87 +365,6 @@
     }
     items.forEach((item, index) => { item.dataset.observed = "true"; item.style.transitionDelay = `${Math.min(index % 2, 1) * 80}ms`; revealObserver.observe(item); });
   }
-  function initDepthField() {
-    const stage = $("#depthFieldReact");
-    if (!stage) return;
-    // Vanilla rebuild of the original DepthField: a continuously rotating
-    // depth cloud — 36 planes of the six site images on circular orbits,
-    // counterclockwise, with scale/opacity driven by each plane's depth.
-    const images = [
-      "assets/magen-logo.svg",
-      "public/assets/alisha-poster.webp",
-      "public/assets/magen-audio.jpg",
-      "public/assets/magen-download.jpg",
-      "public/assets/magen-player.jpg",
-      "public/assets/magen-wallpaper.jpg"
-    ];
-    const COUNT = 36;
-    const ROTATION_SPEED = 11; // degrees per second, as in the original
-    stage.innerHTML = "";
-    let seed = 1234567;
-    const rand = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
-    const planes = [];
-    for (let i = 0; i < COUNT; i += 1) {
-      const img = document.createElement("img");
-      img.className = "depth-plane";
-      img.src = images[i % images.length];
-      img.alt = "";
-      img.decoding = "async";
-      if (i >= images.length) img.loading = "lazy";
-      stage.appendChild(img);
-      const orbit = rand();
-      planes.push({
-        el: img,
-        angle: rand() * Math.PI * 2,
-        radius: 0.16 + orbit * 0.38,
-        depth: rand(),
-        wobble: rand() * Math.PI * 2
-      });
-    }
-    const sizePlanes = () => {
-      const R = Math.min(stage.clientWidth, stage.clientHeight) || 300;
-      planes.forEach((plane) => {
-        plane.el.style.width = `${Math.max(26, R * 0.17 * (0.55 + plane.depth * 0.75)).toFixed(1)}px`;
-      });
-    };
-    const layout = (rotation, time) => {
-      const w = stage.clientWidth, h = stage.clientHeight;
-      if (!w || !h) return;
-      const cx = w / 2, cy = h / 2, R = Math.min(w, h);
-      for (const plane of planes) {
-        const a = plane.angle + rotation * (0.5 + plane.depth * 0.5);
-        const drift = Math.sin(time / 2400 + plane.wobble) * 4;
-        const x = cx + Math.cos(a) * plane.radius * R * 1.08;
-        const y = cy + Math.sin(a) * plane.radius * R * 0.84 + drift;
-        const scale = 0.6 + plane.depth * 0.65;
-        plane.el.style.transform = `translate(-50%, -50%) translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${scale.toFixed(3)})`;
-        plane.el.style.opacity = (0.3 + plane.depth * 0.7).toFixed(2);
-        plane.el.style.zIndex = String(10 + Math.round(plane.depth * 60 + Math.sin(a) * 8));
-      }
-    };
-    sizePlanes();
-    window.addEventListener("resize", sizePlanes);
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { layout(0.7, 0); return; }
-    let rotation = 0, last = performance.now(), raf = null, running = false, onScreen = true;
-    const frame = (now) => {
-      const dt = Math.min(0.05, (now - last) / 1000);
-      last = now;
-      rotation -= dt * ROTATION_SPEED * Math.PI / 180; // counterclockwise
-      layout(rotation, now);
-      raf = running ? requestAnimationFrame(frame) : null;
-    };
-    const start = () => { if (running) return; running = true; last = performance.now(); raf = requestAnimationFrame(frame); };
-    const stop = () => { running = false; if (raf) cancelAnimationFrame(raf); raf = null; };
-    if ("IntersectionObserver" in window) {
-      new IntersectionObserver((entries) => {
-        onScreen = entries[0].isIntersecting;
-        if (onScreen && !document.hidden) start(); else stop();
-      }, { threshold: 0.05 }).observe(stage);
-    } else start();
-    document.addEventListener("visibilitychange", () => {
-      if (document.hidden) stop(); else if (onScreen) start();
-    });
-  }
   function detectBrowserLanguage() {
     const languages = [navigator.language, ...(Array.isArray(navigator.languages) ? navigator.languages : [])].filter(Boolean);
     const preferred = languages.find((language) => /^(ar|en)(?:[-_]|$)/i.test(language));
@@ -470,7 +389,6 @@
     renderApps();
     renderDownloadStats();
     observeReveals();
-    initDepthField();
     $("#yearNow").textContent = String(new Date().getFullYear());
     $("#languageToggle").addEventListener("click", () => applyLanguage(state.lang === "en" ? "ar" : "en"));
     $("#modeToggle").addEventListener("click", () => applyTheme(state.theme === "dark" ? "light" : "dark"));
