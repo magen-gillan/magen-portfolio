@@ -368,29 +368,83 @@
   function initDepthField() {
     const stage = $("#depthFieldReact");
     if (!stage) return;
-    const layers = $$(".depth-layer", stage);
-    const hero = stage.closest(".hero");
-    if (!layers.length || !hero) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !window.matchMedia("(pointer: fine)").matches) return;
-    let raf = null;
-    let targetX = 0, targetY = 0, currentX = 0, currentY = 0;
-    const tick = () => {
-      currentX += (targetX - currentX) * .06;
-      currentY += (targetY - currentY) * .06;
-      layers.forEach((layer) => {
-        const depth = parseFloat(layer.dataset.depth || "10");
-        layer.style.transform = `translate3d(${(-currentX * depth).toFixed(2)}px, ${(-currentY * depth).toFixed(2)}px, 0)`;
+    // Vanilla rebuild of the original DepthField: a continuously rotating
+    // depth cloud — 36 planes of the six site images on circular orbits,
+    // counterclockwise, with scale/opacity driven by each plane's depth.
+    const images = [
+      "assets/magen-logo.svg",
+      "public/assets/alisha-poster.webp",
+      "public/assets/magen-audio.jpg",
+      "public/assets/magen-download.jpg",
+      "public/assets/magen-player.jpg",
+      "public/assets/magen-wallpaper.jpg"
+    ];
+    const COUNT = 36;
+    const ROTATION_SPEED = 11; // degrees per second, as in the original
+    stage.innerHTML = "";
+    let seed = 1234567;
+    const rand = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+    const planes = [];
+    for (let i = 0; i < COUNT; i += 1) {
+      const img = document.createElement("img");
+      img.className = "depth-plane";
+      img.src = images[i % images.length];
+      img.alt = "";
+      img.decoding = "async";
+      if (i >= images.length) img.loading = "lazy";
+      stage.appendChild(img);
+      const orbit = rand();
+      planes.push({
+        el: img,
+        angle: rand() * Math.PI * 2,
+        radius: 0.16 + orbit * 0.38,
+        depth: rand(),
+        wobble: rand() * Math.PI * 2
       });
-      raf = Math.abs(targetX - currentX) > .001 || Math.abs(targetY - currentY) > .001 ? requestAnimationFrame(tick) : null;
+    }
+    const sizePlanes = () => {
+      const R = Math.min(stage.clientWidth, stage.clientHeight) || 300;
+      planes.forEach((plane) => {
+        plane.el.style.width = `${Math.max(26, R * 0.17 * (0.55 + plane.depth * 0.75)).toFixed(1)}px`;
+      });
     };
-    const kick = () => { if (!raf) raf = requestAnimationFrame(tick); };
-    hero.addEventListener("pointermove", (event) => {
-      const rect = hero.getBoundingClientRect();
-      targetX = (event.clientX - rect.left) / rect.width - .5;
-      targetY = (event.clientY - rect.top) / rect.height - .5;
-      kick();
+    const layout = (rotation, time) => {
+      const w = stage.clientWidth, h = stage.clientHeight;
+      if (!w || !h) return;
+      const cx = w / 2, cy = h / 2, R = Math.min(w, h);
+      for (const plane of planes) {
+        const a = plane.angle + rotation * (0.5 + plane.depth * 0.5);
+        const drift = Math.sin(time / 2400 + plane.wobble) * 4;
+        const x = cx + Math.cos(a) * plane.radius * R * 1.08;
+        const y = cy + Math.sin(a) * plane.radius * R * 0.84 + drift;
+        const scale = 0.6 + plane.depth * 0.65;
+        plane.el.style.transform = `translate(-50%, -50%) translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${scale.toFixed(3)})`;
+        plane.el.style.opacity = (0.3 + plane.depth * 0.7).toFixed(2);
+        plane.el.style.zIndex = String(10 + Math.round(plane.depth * 60 + Math.sin(a) * 8));
+      }
+    };
+    sizePlanes();
+    window.addEventListener("resize", sizePlanes);
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { layout(0.7, 0); return; }
+    let rotation = 0, last = performance.now(), raf = null, running = false, onScreen = true;
+    const frame = (now) => {
+      const dt = Math.min(0.05, (now - last) / 1000);
+      last = now;
+      rotation -= dt * ROTATION_SPEED * Math.PI / 180; // counterclockwise
+      layout(rotation, now);
+      raf = running ? requestAnimationFrame(frame) : null;
+    };
+    const start = () => { if (running) return; running = true; last = performance.now(); raf = requestAnimationFrame(frame); };
+    const stop = () => { running = false; if (raf) cancelAnimationFrame(raf); raf = null; };
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver((entries) => {
+        onScreen = entries[0].isIntersecting;
+        if (onScreen && !document.hidden) start(); else stop();
+      }, { threshold: 0.05 }).observe(stage);
+    } else start();
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) stop(); else if (onScreen) start();
     });
-    hero.addEventListener("pointerleave", () => { targetX = 0; targetY = 0; kick(); });
   }
   function detectBrowserLanguage() {
     const languages = [navigator.language, ...(Array.isArray(navigator.languages) ? navigator.languages : [])].filter(Boolean);
