@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>موقع Magen Gillan — تغيير المظهر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Noto Sans Arabic", system-ui, sans-serif; background: #0c0b08; }
+.topbar { position: sticky; top: 0; z-index: 200; background: rgba(12,11,8,.95); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(244,241,232,.16); color: #F4F1E8; }
+.topbar-in { max-width: 1180px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.topbar .ttl { font-size: 15px; font-weight: 700; }
+.topbar .cur { font-size: 12.5px; color: #B9B5A7; }
+.topbar .cur b { color: #F4F1E8; }
+#themeBtn { margin-inline-start: auto; border: none; cursor: pointer; background: #D9A441; color: #171408; font: inherit; font-weight: 800; font-size: 15px; border-radius: 12px; padding: 12px 22px; transition: transform .3s cubic-bezier(0.22,1,0.36,1), background .25s; }
+#themeBtn:hover { transform: translateY(-1px); background: #E9BC63; }
+#themeBtn:active { transform: scale(.97); }
+.model[hidden] { display: none; }
+.model iframe.mainframe { width: 100%; height: calc(100vh - 58px); border: 0; display: block; background: #131209; }
+
+/* ---- Model 4 (Impeccable) ---- */
+/* ============ MODEL 4 — Impeccable (new-work, Persuade mode) =======
+   World: a letterpress broadside. Fraunces, cream paper, printer's red.
+   Craft floor honoured: NO eyebrow/kicker (ban), no section numbers,
+   no gradient text, no icon-card grid, no hero-metric template,
+   contrast >= 4.5:1, themed selection/focus, ONE authored motion moment. */
+.m4 { --paper:#FAF5EA; --paper2:#F3ECDB; --ink:#211B12; --soft:#57493A; --red:#A83A24; --red-d:#8C2E1C; --rule:#211B12; background: var(--paper); color: var(--ink); font-family: "Public Sans","Noto Sans Arabic",system-ui,sans-serif; direction: ltr; }
+.m4 ::selection { background: var(--red); color: var(--paper); }
+.m4 .wrap { width: min(1120px, calc(100% - 72px)); margin-inline: auto; }
+.m4 h1,.m4 h2,.m4 h3,.m4 p { margin: 0; }
+.m4 .serif { font-family: "Fraunces",serif; }
+.m4 a:focus-visible, .m4 summary:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; border-radius: 2px; }
+.m4 .mast { border-bottom: 3px double var(--rule); padding-block: 20px; display: flex; align-items: center; gap: 18px; }
+.m4 .mast img { width: 52px; height: 52px; border-radius: 50%; border: 2px solid var(--rule); object-fit: cover; }
+.m4 .mast .nm { font-family: "Fraunces",serif; font-weight: 900; font-size: 26px; letter-spacing: -.01em; }
+.m4 .mast .rl { margin-inline-start: auto; display: flex; gap: 28px; }
+.m4 .mast .rl a { color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 600; border-bottom: 1px solid transparent; }
+.m4 .mast .rl a:hover { border-bottom-color: var(--red); color: var(--red-d); }
+.m4 .hero { padding-block: 88px 72px; border-bottom: 1px solid var(--rule); }
+.m4 .hero h1 { font-family: "Fraunces",serif; font-weight: 900; font-size: clamp(46px, 7.4vw, 96px); line-height: .98; letter-spacing: -.02em; max-width: 12ch; }
+.m4 .hero h1 .line { display: block; overflow: hidden; }
+.m4 .hero h1 .line span { display: block; animation: m4rise 1s cubic-bezier(0.22,1,0.36,1) both; }
+.m4 .hero h1 .line:nth-child(2) span { animation-delay: .12s; }
+.m4 .hero h1 .line:nth-child(3) span { animation-delay: .24s; }
+@keyframes m4rise { from { transform: translateY(105%); } to { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .m4 .hero h1 .line span { animation: none; } }
+.m4 .hero h1 em { font-style: italic; font-weight: 600; color: var(--red-d); }
+.m4 .hero .cols { display: grid; grid-template-columns: 1.2fr .8fr; gap: 56px; margin-top: 48px; align-items: start; }
+.m4 .hero .lead { font-size: 20px; line-height: 31px; color: var(--ink); max-width: 52ch; }
+.m4 .hero .lead b { font-weight: 600; }
+.m4 .hero .side { font-size: 16px; line-height: 26px; color: var(--soft); border-inline-start: 1px solid var(--rule); padding-inline-start: 24px; }
+.m4 .get { display: inline-block; margin-top: 32px; background: var(--red); color: #FFF7EA; font-weight: 600; font-size: 16px; padding: 15px 28px; border-radius: 4px; text-decoration: none; box-shadow: 0 10px 22px rgba(168,58,36,.28); transition: transform .35s cubic-bezier(0.22,1,0.36,1), background .25s; }
+.m4 .get:hover { transform: translateY(-2px); background: var(--red-d); }
+.m4 .get:active { transform: scale(.98); }
+.m4 section.blk { padding-block: 88px; border-bottom: 1px solid var(--rule); }
+.m4 .blk h2 { font-family: "Fraunces",serif; font-weight: 900; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.02; letter-spacing: -.015em; margin-bottom: 20px; max-width: 18ch; }
+.m4 .blk .intro { font-size: 18px; line-height: 28px; color: var(--soft); max-width: 58ch; margin-bottom: 56px; }
+.m4 .app { display: grid; grid-template-columns: minmax(0,7fr) minmax(0,5fr); gap: 48px; align-items: center; padding-block: 44px; border-top: 1px solid rgba(33,27,18,.25); }
+.m4 .app:first-of-type { border-top: none; padding-top: 8px; }
+.m4 .app img { width: 100%; aspect-ratio: 16/10; object-fit: cover; border: 1px solid var(--rule); display: block; }
+.m4 .app h3 { font-family: "Fraunces",serif; font-size: 32px; font-weight: 900; letter-spacing: -.01em; }
+.m4 .app .v { font-size: 14px; color: var(--red-d); font-weight: 600; margin-top: 6px; }
+.m4 .app p { margin-top: 14px; font-size: 16px; line-height: 26px; color: var(--soft); }
+.m4 .app .row { margin-top: 22px; display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+.m4 .app .row .dl { background: var(--ink); color: var(--paper); padding: 12px 20px; border-radius: 4px; font-weight: 600; font-size: 14px; text-decoration: none; transition: transform .35s cubic-bezier(0.22,1,0.36,1), background .25s; }
+.m4 .app .row .dl:hover { transform: translateY(-2px); background: var(--red-d); }
+.m4 .app .row .sc { color: var(--ink); font-weight: 600; font-size: 14px; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--red); }
+.m4 .belief { font-family: "Fraunces",serif; font-size: clamp(26px, 3.6vw, 42px); line-height: 1.25; font-weight: 600; max-width: 26ch; }
+.m4 .belief em { color: var(--red-d); }
+.m4 .belief-note { margin-top: 24px; font-size: 17px; line-height: 27px; color: var(--soft); max-width: 56ch; }
+.m4 .qa div { border-top: 1px solid rgba(33,27,18,.25); padding-block: 22px; display: grid; grid-template-columns: 1fr 1.4fr; gap: 32px; }
+.m4 .qa h3 { font-size: 17px; font-weight: 600; }
+.m4 .qa p { font-size: 16px; line-height: 25px; color: var(--soft); }
+.m4 footer { padding-block: 36px; }
+.m4 .foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 14px; color: var(--soft); }
+.m4 .foot .serif { font-weight: 900; color: var(--ink); font-size: 16px; }
+@media (max-width: 820px) { .m4 .hero .cols, .m4 .app, .m4 .qa div { grid-template-columns: 1fr; } .m4 .mast .rl { display: none; } .m4 .wrap { width: calc(100% - 40px); } }
+
+</style>
+<style>
+/* ============ MODEL 5 — Theme Factory, custom theme "Nile Dusk" =====
+   Generated per the skill's create-your-own-theme path:
+   Nile Teal #07332F (deep ground) · Papyrus #F3EAD3 (light surface/text)
+   Hibiscus Coral #FF6B4A (primary accent) · Brass #C9A227 (secondary)
+   River Ink #0E2422 (text on papyrus) · Headers: Bricolage Grotesque
+   Body: Public Sans. Applied consistently across the whole page. */
+.m5 { --teal:#07332F; --teal2:#0B423C; --teal3:#0E2422; --papyrus:#F3EAD3; --papyrus2:#EADFC2; --coral:#FF6B4A; --coral-d:#E04E2C; --brass:#C9A227; --ink:#0E2422; --soft-d:#CBBFA3; background: var(--teal); color: var(--papyrus); font-family: "Public Sans","Noto Sans Arabic",system-ui,sans-serif; direction: ltr; }
+.m5 .wrap { width: min(1160px, calc(100% - 72px)); margin-inline: auto; }
+.m5 h1,.m5 h2,.m5 h3,.m5 p { margin: 0; }
+.m5 .disp { font-family: "Bricolage Grotesque","Noto Sans Arabic",sans-serif; }
+.m5 nav { display: flex; align-items: center; gap: 16px; padding-block: 24px; }
+.m5 nav .ring { width: 58px; height: 58px; border-radius: 50%; border: 2px solid var(--brass); display: grid; place-items: center; padding: 4px; }
+.m5 nav .ring img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+.m5 nav .nm { font-family: "Bricolage Grotesque",sans-serif; font-weight: 800; font-size: 20px; line-height: 1.1; }
+.m5 nav .nm span { display: block; font-family: "Public Sans",sans-serif; font-weight: 500; font-size: 12px; color: var(--brass); letter-spacing: .12em; text-transform: uppercase; }
+.m5 nav .lk { margin-inline-start: auto; display: flex; gap: 28px; }
+.m5 nav .lk a { color: var(--papyrus); text-decoration: none; font-size: 14px; font-weight: 600; opacity: .85; }
+.m5 nav .lk a:hover { opacity: 1; color: var(--coral); }
+.m5 .hero { display: grid; grid-template-columns: minmax(0,7fr) minmax(0,5fr); gap: 56px; align-items: center; padding-block: 72px 88px; }
+.m5 .hero h1 { font-family: "Bricolage Grotesque",sans-serif; font-weight: 800; font-size: clamp(44px, 6.6vw, 84px); line-height: .98; letter-spacing: -.01em; }
+.m5 .hero h1 .c { color: var(--coral); }
+.m5 .hero h1 .b { color: var(--brass); }
+.m5 .hero p { margin-top: 24px; font-size: 18px; line-height: 28px; color: var(--soft-d); max-width: 48ch; }
+.m5 .hero .row { display: flex; gap: 12px; margin-top: 32px; flex-wrap: wrap; }
+.m5 .btn { display: inline-flex; padding: 14px 24px; border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none; transition: transform .35s cubic-bezier(0.22,1,0.36,1), background .25s; }
+.m5 .btn:hover { transform: translateY(-2px); }
+.m5 .btn:active { transform: scale(.97); }
+.m5 .btn-c { background: var(--coral); color: var(--teal3); }
+.m5 .btn-c:hover { background: var(--coral-d); color: #FFF3E4; }
+.m5 .btn-o { border: 1.5px solid var(--brass); color: var(--papyrus); }
+.m5 .btn-o:hover { background: rgba(201,162,39,.14); }
+.m5 .medal { justify-self: center; width: min(340px, 80vw); aspect-ratio: 1; border-radius: 50%; border: 2px solid var(--brass); padding: 14px; position: relative; }
+.m5 .medal::after { content: ""; position: absolute; inset: -22px; border-radius: 50%; border: 1px dashed rgba(201,162,39,.5); }
+.m5 .medal img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
+.m5 .pap { background: var(--papyrus); color: var(--ink); border-radius: 28px; padding: 64px; margin-bottom: 88px; }
+.m5 .pap h2 { font-family: "Bricolage Grotesque",sans-serif; font-weight: 800; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.02; letter-spacing: -.01em; margin-bottom: 14px; }
+.m5 .pap .intro { color: #4A4234; font-size: 17px; line-height: 27px; max-width: 56ch; margin-bottom: 48px; }
+.m5 .app { display: grid; grid-template-columns: 120px 1fr auto; gap: 28px; align-items: center; padding-block: 26px; border-top: 1.5px solid #D8CBA6; }
+.m5 .app img { width: 120px; height: 120px; border-radius: 20px; object-fit: cover; border: 1.5px solid #D8CBA6; }
+.m5 .app h3 { font-family: "Bricolage Grotesque",sans-serif; font-size: 24px; font-weight: 700; }
+.m5 .app h3 .v { font-family: "Public Sans",sans-serif; font-size: 13px; font-weight: 600; color: var(--coral-d); margin-inline-start: 10px; }
+.m5 .app p { margin-top: 6px; color: #4A4234; font-size: 15px; line-height: 24px; max-width: 52ch; }
+.m5 .app .dl { background: var(--teal); color: var(--papyrus); padding: 13px 22px; border-radius: 999px; font-weight: 600; font-size: 14px; text-decoration: none; white-space: nowrap; transition: background .25s, transform .35s cubic-bezier(0.22,1,0.36,1); }
+.m5 .app .dl:hover { background: var(--coral-d); transform: translateY(-2px); }
+.m5 .river { padding-bottom: 88px; }
+.m5 .river h2 { font-family: "Bricolage Grotesque",sans-serif; font-weight: 800; font-size: clamp(30px, 4.2vw, 50px); line-height: 1.05; max-width: 20ch; }
+.m5 .river h2 .c { color: var(--coral); }
+.m5 .river p { margin-top: 20px; color: var(--soft-d); font-size: 17px; line-height: 27px; max-width: 58ch; }
+.m5 .river .fact { margin-top: 36px; display: flex; gap: 40px; flex-wrap: wrap; }
+.m5 .river .fact div .v { font-family: "Bricolage Grotesque",sans-serif; font-size: 34px; font-weight: 800; color: var(--brass); font-variant-numeric: tabular-nums; }
+.m5 .river .fact div .l { font-size: 13px; color: var(--soft-d); margin-top: 4px; }
+.m5 .qa { background: var(--teal2); border-radius: 28px; padding: 56px 64px; margin-bottom: 88px; }
+.m5 .qa h2 { font-family: "Bricolage Grotesque",sans-serif; font-weight: 800; font-size: 34px; margin-bottom: 32px; }
+.m5 .qa details { border-top: 1px solid rgba(243,234,211,.22); padding-block: 18px; }
+.m5 .qa summary { cursor: pointer; font-weight: 600; font-size: 16px; }
+.m5 .qa p { margin-top: 8px; color: var(--soft-d); font-size: 15px; line-height: 24px; max-width: 60ch; }
+.m5 footer { border-top: 1px solid rgba(243,234,211,.22); padding-block: 30px; }
+.m5 .foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--soft-d); }
+.m5 .foot b { color: var(--papyrus); }
+@media (max-width: 860px) { .m5 .hero { grid-template-columns: 1fr; } .m5 .pap, .m5 .qa { padding: 36px 24px; border-radius: 20px; } .m5 .app { grid-template-columns: 84px 1fr; } .m5 .app img { width: 84px; height: 84px; } .m5 .app .dl { grid-column: 1 / -1; text-align: center; } .m5 nav .lk { display: none; } .m5 .wrap { width: calc(100% - 40px); } }
+
+/* ============ MODEL 6 — Modern Web Guidance ========================
+   Built from retrieved guides: scrollytelling (view-timeline reveals,
+   @supports guard incl. animation-range check, reduced-motion off,
+   transform/opacity only) + declarative popover (popovertarget, no JS
+   needed to open) + container queries + color-mix + :has. */
+.m6 { --bg:#0B0F14; --panel:#11161D; --panel2:#161D27; --text:#E8EEF4; --soft:#9DB2C6; --faint:#63768A; --line:rgba(157,178,198,.18); --cy:#38E1FF; --lm:#B6F09C; background: var(--bg); color: var(--text); font-family: "Space Grotesk","Noto Sans Arabic",system-ui,sans-serif; direction: ltr; }
+.m6 ::selection { background: var(--cy); color: #04222B; }
+.m6 .wrap { width: min(1180px, calc(100% - 64px)); margin-inline: auto; }
+.m6 h1,.m6 h2,.m6 h3,.m6 p { margin: 0; }
+.m6 .mono { font-family: "IBM Plex Mono",monospace; font-size: 12px; letter-spacing: .05em; }
+.m6 .progress { position: sticky; top: 64px; height: 3px; background: transparent; z-index: 5; }
+.m6 .progress i { display: block; height: 100%; background: var(--cy); transform-origin: 0 50%; transform: scaleX(0); }
+@supports ((animation-timeline: scroll()) and (animation-range: 0% 100%)) {
+  .m6 .progress i { animation: m6prog auto linear both; animation-timeline: scroll(root); }
+}
+@keyframes m6prog { to { transform: scaleX(1); } }
+.m6 nav { display: flex; align-items: center; gap: 14px; padding-block: 22px; border-bottom: 1px solid var(--line); }
+.m6 nav img { width: 40px; height: 40px; border-radius: 10px; }
+.m6 nav .nm { font-weight: 700; font-size: 17px; }
+.m6 nav .nm span { color: var(--cy); }
+.m6 nav .lk { margin-inline-start: auto; display: flex; gap: 26px; align-items: center; }
+.m6 nav .lk a { color: var(--soft); text-decoration: none; font-size: 14px; font-weight: 500; }
+.m6 nav .lk a:hover { color: var(--text); }
+.m6 .hero { padding-block: 84px 72px; }
+.m6 .hero h1 { font-size: clamp(44px, 7vw, 92px); font-weight: 700; line-height: .98; letter-spacing: -.03em; max-width: 13ch; }
+.m6 .hero h1 .cy { color: var(--cy); }
+.m6 .hero .sub { margin-top: 26px; font-size: 19px; line-height: 29px; color: var(--soft); max-width: 54ch; }
+.m6 .hero .row { display: flex; gap: 12px; margin-top: 34px; flex-wrap: wrap; }
+.m6 .btn { display: inline-flex; padding: 14px 24px; border-radius: 10px; background: var(--cy); color: #032630; font-weight: 700; font-size: 15px; text-decoration: none; border: 1px solid var(--cy); transition: transform .3s cubic-bezier(0.22,1,0.36,1), background .25s; }
+.m6 .btn:hover { transform: translateY(-2px); background: color-mix(in srgb, var(--cy) 82%, white); }
+.m6 .btn:active { transform: scale(.97); }
+.m6 .btn.gh { background: transparent; color: var(--text); border-color: var(--line); }
+.m6 .btn.gh:hover { border-color: var(--cy); color: var(--cy); }
+.m6 section.blk { padding-block: 84px; border-top: 1px solid var(--line); }
+.m6 .blk h2 { font-size: clamp(32px, 4.6vw, 54px); font-weight: 700; letter-spacing: -.025em; line-height: 1.02; margin-bottom: 16px; }
+.m6 .blk .intro { color: var(--soft); font-size: 17px; line-height: 27px; max-width: 56ch; margin-bottom: 48px; }
+.m6 .deck { container-type: inline-size; container-name: deck; }
+.m6 .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.m6 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 26px; display: grid; grid-template-columns: 92px 1fr; gap: 22px; align-items: start; }
+@container deck (max-width: 700px) { .m6 .cards { grid-template-columns: 1fr; } }
+@container deck (max-width: 430px) { .m6 .card { grid-template-columns: 1fr; } .m6 .card img { width: 72px; height: 72px; } }
+.m6 .card img { width: 92px; height: 92px; border-radius: 16px; object-fit: cover; border: 1px solid var(--line); }
+.m6 .card h3 { font-size: 21px; font-weight: 700; }
+.m6 .card h3 .v { font-family: "IBM Plex Mono",monospace; font-size: 12px; color: var(--cy); font-weight: 500; margin-inline-start: 8px; }
+.m6 .card p { margin-top: 8px; color: var(--soft); font-size: 15px; line-height: 23px; }
+.m6 .card .row { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+.m6 .card .dl { background: var(--cy); color: #032630; font-weight: 700; font-size: 13px; padding: 10px 16px; border-radius: 8px; text-decoration: none; }
+.m6 .card .dl:hover { background: color-mix(in srgb, var(--cy) 82%, white); }
+.m6 .card .info { background: transparent; border: 1px solid var(--line); color: var(--text); font: inherit; font-size: 13px; font-weight: 600; padding: 10px 16px; border-radius: 8px; cursor: pointer; }
+.m6 .card .info:hover { border-color: var(--cy); color: var(--cy); }
+.m6 [popover] { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 16px; padding: 26px; width: min(420px, calc(100vw - 40px)); box-shadow: 0 30px 60px rgba(0,0,0,.5); }
+.m6 [popover] h4 { margin: 0 0 10px; font-size: 18px; }
+.m6 [popover] p { color: var(--soft); font-size: 14px; line-height: 22px; }
+.m6 [popover] .mono { color: var(--cy); }
+.m6 [popover]::backdrop { background: rgba(4,8,12,.6); backdrop-filter: blur(3px); }
+.m6 [popover] { opacity: 0; transform: translateY(10px) scale(.98); transition: opacity .3s, transform .3s cubic-bezier(0.22,1,0.36,1), overlay .3s allow-discrete, display .3s allow-discrete; }
+.m6 [popover]:popover-open { opacity: 1; transform: none; }
+@starting-style { .m6 [popover]:popover-open { opacity: 0; transform: translateY(10px) scale(.98); } }
+@supports ((animation-timeline: scroll()) and (animation-range: 0% 100%)) {
+  .m6 .rv { animation: m6in auto linear both; animation-timeline: view(); animation-range: entry 5% entry 65%; }
+}
+@keyframes m6in { from { opacity: 0; transform: translateY(36px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .m6 .rv, .m6 .progress i { animation: none !important; transform: none !important; } }
+.m6 .specs { display: grid; grid-template-columns: repeat(4,1fr); gap: 18px; }
+.m6 .spec { border: 1px solid var(--line); border-radius: 18px; padding: 26px; background: var(--panel); }
+.m6 .spec .v { font-size: 40px; font-weight: 700; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.m6 .spec .v i { font-style: normal; color: var(--cy); }
+.m6 .spec .l { color: var(--faint); font-size: 13px; margin-top: 6px; line-height: 19px; }
+.m6 .qa details { border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; background: var(--panel); }
+.m6 .qa details + details { margin-top: 12px; }
+.m6 .qa details:has(> summary:hover) { border-color: var(--cy); }
+.m6 .qa summary { cursor: pointer; font-weight: 600; font-size: 16px; }
+.m6 .qa p { margin-top: 10px; color: var(--soft); font-size: 15px; line-height: 24px; }
+.m6 footer { border-top: 1px solid var(--line); padding-block: 30px; }
+.m6 .foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; color: var(--faint); font-size: 13px; }
+.m6 .foot b { color: var(--text); }
+@media (max-width: 760px) { .m6 .specs { grid-template-columns: repeat(2,1fr); } .m6 nav .lk a { display: none; } .m6 .wrap { width: calc(100% - 40px); } }
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="ttl">موقع Magen Gillan — خمسة مظاهر</span>
+    <span class="cur">المظهر الحالي: <b id="curName">الصفحة الرئيسية — المربع الدوّار</b></span>
+    <button id="themeBtn" type="button">تغيير المظهر</button>
+  </div>
+</header>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ================= MODEL 3 — Taste skill (design-taste-frontend) ====
+   Software page. Plain copy, one system, one section per screen, equal
+   edges, no captions under images, hero enters once, hover layer on. */
+.m3 { --paper:#FBFAF7; --ink:#111110; --soft:#55534C; --faint:#8A877C; --hair:#E5E2D8; --blue:#2F5FD0; --blue-d:#2450B4; background: var(--paper); color: var(--ink); font-family: "Inter","Noto Sans Arabic",system-ui,sans-serif; direction: ltr; }
+.m3 .wrap { width: min(1200px, calc(100% - 80px)); margin-inline: auto; }
+.m3 h1,.m3 h2,.m3 h3,.m3 p { margin: 0; }
+.m3 a.u { color: var(--ink); text-decoration: none; background-image: linear-gradient(currentColor,currentColor); background-size: 0% 1.5px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size .45s cubic-bezier(0.22,1,0.36,1); padding-bottom: 2px; }
+.m3 a.u:hover { background-size: 100% 1.5px; }
+.m3 .btn { display: inline-flex; align-items: center; gap: 8px; background: var(--ink); color: #fff; border: 1px solid var(--ink); border-radius: 10px; padding: 13px 22px; font-size: 15px; font-weight: 600; text-decoration: none; transition: transform .35s cubic-bezier(0.22,1,0.36,1), background .25s; }
+.m3 .btn:hover { transform: translateY(-2px); background: var(--blue-d); border-color: var(--blue-d); }
+.m3 .btn:active { transform: translateY(0) scale(.98); }
+.m3 .btn.ghost { background: transparent; color: var(--ink); border-color: #C9C5B8; }
+.m3 .btn.ghost:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+.m3 nav { display: flex; align-items: center; gap: 14px; padding-block: 22px; }
+.m3 nav img { width: 38px; height: 38px; border-radius: 9px; }
+.m3 nav .nm { font-weight: 700; font-size: 16px; letter-spacing: -.01em; }
+.m3 nav .lk { margin-inline-start: auto; display: flex; gap: 30px; align-items: center; }
+.m3 nav .lk a { font-size: 14px; font-weight: 500; color: var(--soft); }
+.m3 nav .lk a:hover { color: var(--ink); }
+.m3 [data-enter] { animation: m3in .9s cubic-bezier(0.22,1,0.36,1) both; }
+.m3 [data-enter="2"] { animation-delay: .1s; } .m3 [data-enter="3"] { animation-delay: .2s; } .m3 [data-enter="4"] { animation-delay: .32s; }
+@keyframes m3in { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.m3 .hero { min-height: calc(100vh - 190px); display: flex; flex-direction: column; justify-content: center; padding-block: 40px 64px; }
+.m3 .hero .kick { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); margin-bottom: 26px; }
+.m3 .hero h1 { font-size: clamp(42px, 6.4vw, 84px); line-height: 1.02; font-weight: 800; letter-spacing: -.03em; max-width: 12ch; }
+.m3 .hero .sub { margin-top: 26px; font-size: 19px; line-height: 29px; color: var(--soft); max-width: 46ch; }
+.m3 .hero .row { display: flex; gap: 12px; margin-top: 34px; flex-wrap: wrap; }
+.m3 .strip { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; margin-top: 56px; }
+.m3 .strip a { display: block; border-radius: 16px; overflow: hidden; border: 1px solid var(--hair); transition: transform .4s cubic-bezier(0.22,1,0.36,1), box-shadow .4s; }
+.m3 .strip a:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(17,17,16,.12); }
+.m3 .strip img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; transition: transform .6s cubic-bezier(0.22,1,0.36,1); }
+.m3 .strip a:hover img { transform: scale(1.03); }
+.m3 section.blk { padding-block: 110px; border-top: 1px solid var(--hair); }
+.m3 .shead { margin-bottom: 64px; }
+.m3 .shead .kick { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--faint); margin-bottom: 16px; }
+.m3 .shead h2 { font-size: clamp(32px, 4.4vw, 52px); font-weight: 800; letter-spacing: -.025em; line-height: 1.05; }
+.m3 .app { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,6fr); gap: 64px; align-items: center; padding-block: 56px; border-top: 1px solid var(--hair); }
+.m3 .app:first-of-type { border-top: none; padding-top: 0; }
+.m3 .app .ph { border-radius: 20px; overflow: hidden; border: 1px solid var(--hair); }
+.m3 .app .ph img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; transition: transform .6s cubic-bezier(0.22,1,0.36,1); }
+.m3 .app:hover .ph img { transform: scale(1.02); }
+.m3 .app h3 { font-size: 30px; font-weight: 700; letter-spacing: -.02em; }
+.m3 .app h3 .v { font-size: 13px; font-weight: 600; color: var(--blue); letter-spacing: .06em; margin-inline-start: 12px; vertical-align: middle; }
+.m3 .app p { margin-top: 14px; font-size: 17px; line-height: 27px; color: var(--soft); max-width: 44ch; }
+.m3 .app .row { display: flex; gap: 12px; margin-top: 28px; align-items: center; flex-wrap: wrap; }
+.m3 .app .row .src { font-size: 14px; font-weight: 600; }
+.m3 .moment { padding-block: 130px; border-top: 1px solid var(--hair); }
+.m3 .moment h2 { font-size: clamp(38px, 6vw, 76px); font-weight: 800; letter-spacing: -.03em; line-height: 1.04; max-width: 16ch; }
+.m3 .moment h2 span { color: var(--faint); }
+.m3 .moment p { margin-top: 28px; font-size: 18px; line-height: 28px; color: var(--soft); max-width: 52ch; }
+.m3 .nums { display: grid; grid-template-columns: repeat(4,1fr); border-block: 1px solid var(--hair); }
+.m3 .num { padding: 36px 28px; border-inline-end: 1px solid var(--hair); }
+.m3 .num:last-child { border-inline-end: none; }
+.m3 .num .v { font-size: 46px; font-weight: 800; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.m3 .num .l { margin-top: 8px; font-size: 14px; color: var(--soft); line-height: 20px; }
+.m3 .qa { max-width: 760px; }
+.m3 .qa details { border-top: 1px solid var(--hair); padding-block: 22px; }
+.m3 .qa details:last-child { border-bottom: 1px solid var(--hair); }
+.m3 .qa summary { cursor: pointer; font-size: 17px; font-weight: 600; list-style: none; }
+.m3 .qa p { margin-top: 10px; font-size: 16px; line-height: 25px; color: var(--soft); }
+.m3 footer { border-top: 1px solid var(--hair); padding-block: 36px; }
+.m3 .foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--faint); }
+.m3 .foot b { color: var(--ink); }
+@media (max-width: 860px) { .m3 .app { grid-template-columns: 1fr; gap: 28px; } .m3 .strip { grid-template-columns: repeat(2,1fr); } .m3 .nums { grid-template-columns: repeat(2,1fr); } .m3 .num { border-bottom: 1px solid var(--hair); } .m3 nav .lk a:not(.btn) { display: none; } }
+@media (max-width: 680px) { .m3 .wrap { width: calc(100% - 40px); } .m3 section.blk { padding-block: 72px; } .m3 .hero { min-height: 0; } }
+</style>
+
+<!-- ================= MODEL 3 (Taste, from scratch) ================= -->
+<div class="model" id="modelMain">
+  <iframe class="mainframe" src="https://magen-gillan.github.io/magen-portfolio/" title="الصفحة الرئيسية — المربع الدوّار" loading="eager"></iframe>
+</div>
+
+<div class="model" id="model3" hidden>
+<div class="m3">
+  <div class="wrap">
+    <nav>
+      <img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-logo.jpg" alt="Magen Gillan logo">
+      <span class="nm">Magen Gillan</span>
+      <div class="lk"><a class="u" href="#n3apps">Apps</a><a class="u" href="#n3numbers">Numbers</a><a class="u" href="#n3qa">Questions</a><a class="btn" style="padding:10px 18px" href="https://github.com/magen-gillan" target="_blank" rel="noreferrer">GitHub</a></div>
+    </nav>
+
+    <div class="hero">
+      <p class="kick" data-enter="1">Android apps by Magen Gillan</p>
+      <h1 data-enter="2">Four apps for the phone you already own</h1>
+      <p class="sub" data-enter="3">A video player, a downloader, a music player and a wallpaper app. Each one is free, open source, and published on GitHub. Download one and it works with the files already on your phone.</p>
+      <div class="row" data-enter="3"><a class="btn" href="#n3apps">Get an app</a><a class="btn ghost" href="https://github.com/magen-gillan" target="_blank" rel="noreferrer">github.com/magen-gillan</a></div>
+      <div class="strip" data-enter="4">
+        <a href="https://github.com/magen-gillan/magen-player/releases/latest" target="_blank" rel="noreferrer"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-player.jpg" alt="Magen Player"></a>
+        <a href="https://github.com/magen-gillan/Magen-download/releases/latest" target="_blank" rel="noreferrer"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-download.jpg" alt="Magen Download"></a>
+        <a href="https://github.com/magen-gillan/magen-audio/releases/latest" target="_blank" rel="noreferrer"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-audio.jpg" alt="Magen Audio"></a>
+        <a href="https://github.com/magen-gillan/magen-wallpaper/releases/latest" target="_blank" rel="noreferrer"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-wallpaper.jpg" alt="Magen Wallpaper"></a>
+      </div>
+    </div>
+
+    <section class="blk" id="n3apps">
+      <div class="shead"><p class="kick">The apps</p><h2>One app per job</h2></div>
+      <article class="app"><div class="ph"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-player.jpg" alt="Magen Player"></div><div><h3>Magen Player<span class="v">v5.5.10</span></h3><p>Plays the video files stored on your phone. Open it, choose a file, watch it. There is no feed, no recommendations and nothing to sign into.</p><div class="row"><a class="btn" href="https://github.com/magen-gillan/magen-player/releases/latest" target="_blank" rel="noreferrer">Download</a><a class="src u" href="https://github.com/magen-gillan/magen-player" target="_blank" rel="noreferrer">Source code</a></div></div></article>
+      <article class="app"><div class="ph"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-download.jpg" alt="Magen Download"></div><div><h3>Magen Download<span class="v">v2.2.11</span></h3><p>Keeps the media you find online. Paste a link from a supported site and the file is saved to your phone, where it stays.</p><div class="row"><a class="btn" href="https://github.com/magen-gillan/Magen-download/releases/latest" target="_blank" rel="noreferrer">Download</a><a class="src u" href="https://github.com/magen-gillan/Magen-download" target="_blank" rel="noreferrer">Source code</a></div></div></article>
+      <article class="app"><div class="ph"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-audio.jpg" alt="Magen Audio"></div><div><h3>Magen Audio<span class="v">v2.9.10</span></h3><p>Plays your music library the way you filed it. Arabic titles and right to left layouts are handled properly, in the same app as everything else.</p><div class="row"><a class="btn" href="https://github.com/magen-gillan/magen-audio/releases/latest" target="_blank" rel="noreferrer">Download</a><a class="src u" href="https://github.com/magen-gillan/magen-audio" target="_blank" rel="noreferrer">Source code</a></div></div></article>
+      <article class="app"><div class="ph"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-wallpaper.jpg" alt="Magen Wallpaper"></div><div><h3>Magen Wallpaper<span class="v">v4.0.16</span></h3><p>Makes albums out of your own photo folders and rotates them as your wallpaper. Your pictures never leave the phone.</p><div class="row"><a class="btn" href="https://github.com/magen-gillan/magen-wallpaper/releases/latest" target="_blank" rel="noreferrer">Download</a><a class="src u" href="https://github.com/magen-gillan/magen-wallpaper" target="_blank" rel="noreferrer">Source code</a></div></div></article>
+    </section>
+
+    <div class="moment">
+      <h2>No account. No ads. <span>Nothing uploaded.</span></h2>
+      <p>That is not a feature list. It is the starting point every Magen app is built from, and the reason the code is public: you do not have to take this page's word for any of it.</p>
+    </div>
+
+    <section class="blk" id="n3numbers" style="padding-top:0;border-top:none">
+      <div class="shead"><p class="kick">The numbers</p><h2>Counted by GitHub</h2></div>
+      <div class="nums">
+        <div class="num"><div class="v">233</div><div class="l">APK downloads across all releases of all four apps</div></div>
+        <div class="num"><div class="v">89</div><div class="l">Downloads of Magen Audio, the most downloaded app</div></div>
+        <div class="num"><div class="v">12</div><div class="l">Public releases of Magen Player alone</div></div>
+        <div class="num"><div class="v">4</div><div class="l">Repositories, all public, all readable</div></div>
+      </div>
+    </section>
+
+    <section class="blk" id="n3qa">
+      <div class="shead"><p class="kick">Questions</p><h2>Short answers</h2></div>
+      <div class="qa">
+        <details><summary>What do the apps cost</summary><p>Nothing. They are free, and the source code is open.</p></details>
+        <details><summary>Where does the download come from</summary><p>GitHub Releases. The buttons on this page link to the latest release of each app.</p></details>
+        <details><summary>Do I need an account</summary><p>No. Not for the apps, and not to read the code.</p></details>
+        <details><summary>Do the apps work offline</summary><p>Player, Audio and Wallpaper work with files on your device. Download needs a connection to fetch media.</p></details>
+        <details><summary>Is Arabic supported</summary><p>Yes, in the apps and on this maker's other pages, with full right to left support in Magen Audio.</p></details>
+      </div>
+    </section>
+  </div>
+  <footer><div class="wrap foot"><span><b>Magen Gillan</b> · © 2026 · Sudan</span><span>All artwork on this page is the maker's own app artwork.</span><span>github.com/magen-gillan</span></div></footer>
+</div>
+</div>
+
+
+<!-- ================= MODEL 4 (Impeccable) ================= -->
+<div class="model" id="model4" hidden>
+<div class="m4">
+  <div class="wrap">
+    <div class="mast">
+      <img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-logo.jpg" alt="Magen Gillan logo">
+      <span class="nm">Magen Gillan</span>
+      <div class="rl"><a href="#n4apps">The Apps</a><a href="#n4belief">A Belief</a><a href="#n4qa">Questions</a><a href="https://github.com/magen-gillan" target="_blank" rel="noreferrer">GitHub</a></div>
+    </div>
+
+    <div class="hero">
+      <h1><span class="line"><span>Software that</span></span><span class="line"><span>asks <em>nothing</em></span></span><span class="line"><span>of you.</span></span></h1>
+      <div class="cols">
+        <div>
+          <p class="lead">Magen Gillan makes Android apps in Sudan and gives them away. They play your videos, keep your music in order, fetch the media you point at, and turn your own photographs into wallpaper. <b>Four apps, each finished, each free.</b></p>
+          <a class="get" href="#n4apps">Meet the apps</a>
+        </div>
+        <p class="side">Everything here is published on GitHub, source included, because software that respects you should be easy to inspect. If you read code, you are welcome to read all of it. If you do not, the apps simply work.</p>
+      </div>
+    </div>
+
+    <section class="blk" id="n4apps">
+      <h2 class="serif">The apps, one at a time</h2>
+      <p class="intro">No grid of lookalike boxes. Each app gets the room its job deserves, a picture of itself, and a button that goes straight to the latest release.</p>
+      <article class="app"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-player.jpg" alt="Magen Player"><div><h3>Magen Player</h3><p class="v">Version 5.5.10 · for video</p><p>The films and clips on your phone, played without ceremony. Player opens fast, keeps its controls out of the picture, and never suggests what you should watch next.</p><div class="row"><a class="dl" href="https://github.com/magen-gillan/magen-player/releases/latest" target="_blank" rel="noreferrer">Download latest version</a><a class="sc" href="https://github.com/magen-gillan/magen-player" target="_blank" rel="noreferrer">Read the source</a></div></div></article>
+      <article class="app"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-download.jpg" alt="Magen Download"><div><h3>Magen Download</h3><p class="v">Version 2.2.11 · for keeping media</p><p>Some things on the internet are worth keeping. Download takes a link from a supported site and puts the file on your phone, where it belongs to you outright.</p><div class="row"><a class="dl" href="https://github.com/magen-gillan/Magen-download/releases/latest" target="_blank" rel="noreferrer">Download latest version</a><a class="sc" href="https://github.com/magen-gillan/Magen-download" target="_blank" rel="noreferrer">Read the source</a></div></div></article>
+      <article class="app"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-audio.jpg" alt="Magen Audio"><div><h3>Magen Audio</h3><p class="v">Version 2.9.10 · for music</p><p>A music player written by someone whose library is half Arabic. Titles sit correctly, layouts run right to left when they should, and the music is the whole point.</p><div class="row"><a class="dl" href="https://github.com/magen-gillan/magen-audio/releases/latest" target="_blank" rel="noreferrer">Download latest version</a><a class="sc" href="https://github.com/magen-gillan/magen-audio" target="_blank" rel="noreferrer">Read the source</a></div></div></article>
+      <article class="app"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-wallpaper.jpg" alt="Magen Wallpaper"><div><h3>Magen Wallpaper</h3><p class="v">Version 4.0.16 · for your photographs</p><p>Your camera roll holds better wallpaper than any store. Wallpaper builds albums from your folders and rotates them quietly in the background of your day.</p><div class="row"><a class="dl" href="https://github.com/magen-gillan/magen-wallpaper/releases/latest" target="_blank" rel="noreferrer">Download latest version</a><a class="sc" href="https://github.com/magen-gillan/magen-wallpaper" target="_blank" rel="noreferrer">Read the source</a></div></div></article>
+    </section>
+
+    <section class="blk" id="n4belief">
+      <p class="belief">An app should be judged by how little of your life it takes: <em>no account, no feed, no upload,</em> and nothing held back for a subscription.</p>
+      <p class="belief-note">That standard is why these four exist, and it is measurable. Across every release on GitHub, people have downloaded the apps 233 times, and not one of those downloads asked them for an email address first.</p>
+    </section>
+
+    <section class="blk" id="n4qa" style="border-bottom:none">
+      <h2 class="serif">Asked, and answered</h2>
+      <div class="qa">
+        <div><h3>Who is Magen Gillan?</h3><p>An independent Android developer in Sudan. One person designs, builds and publishes everything on this page.</p></div>
+        <div><h3>What do the apps cost?</h3><p>Nothing, and the source code is public. There is no paid tier and no plan to invent one.</p></div>
+        <div><h3>Where do I get them?</h3><p>From GitHub Releases. Every download button here opens the newest release of that app.</p></div>
+        <div><h3>Do they work without internet?</h3><p>Player, Audio and Wallpaper are made for the files on your device and work offline. Download, by its nature, fetches.</p></div>
+        <div><h3>Is Arabic supported?</h3><p>Yes, across the apps, with particular care in Audio, where right to left layout is treated as a first-class citizen.</p></div>
+      </div>
+    </section>
+  </div>
+  <footer style="border-top:3px double #211B12"><div class="wrap foot"><span class="serif">Magen Gillan</span><span>Set in Fraunces and Public Sans. Printed on the open web.</span><span>© 2026 · github.com/magen-gillan</span></div></footer>
+</div>
+</div>
+
+<!-- ================= MODEL 5 (Theme Factory — Nile Dusk) ================= -->
+<div class="model" id="model5" hidden>
+<div class="m5">
+  <div class="wrap">
+    <nav>
+      <span class="ring"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-logo.jpg" alt="Magen Gillan logo"></span>
+      <span class="nm">Magen Gillan<span>Android apps · Khartoum</span></span>
+      <div class="lk"><a href="#n5apps">Apps</a><a href="#n5river">The idea</a><a href="#n5qa">Questions</a><a href="https://github.com/magen-gillan" target="_blank" rel="noreferrer">GitHub</a></div>
+    </nav>
+
+    <div class="hero">
+      <div>
+        <h1 class="disp">Small apps,<br><span class="c">deep</span> roots,<br><span class="b">open</span> water.</h1>
+        <p>From Khartoum, where two rivers meet, Magen Gillan builds Android apps that stay close to home: your files, your language, your phone. Four of them, free to download and free to read, down to the last line of code.</p>
+        <div class="row"><a class="btn btn-c" href="#n5apps">See the apps</a><a class="btn btn-o" href="https://github.com/magen-gillan" target="_blank" rel="noreferrer">Follow on GitHub</a></div>
+      </div>
+      <div class="medal"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-logo.jpg" alt="Magen Gillan logo, large"></div>
+    </div>
+
+    <div class="pap" id="n5apps">
+      <h2 class="disp">The four apps</h2>
+      <p class="intro">Each one was built for a single job and a single device: yours. Download any of them from GitHub Releases, where every version is published.</p>
+      <article class="app"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-player.jpg" alt="Magen Player"><div><h3>Magen Player<span class="v">v5.5.10</span></h3><p>Video playback for the files already on your phone. Quick to open, quiet in use, finished when you are.</p></div><a class="dl" href="https://github.com/magen-gillan/magen-player/releases/latest" target="_blank" rel="noreferrer">Download</a></article>
+      <article class="app"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-download.jpg" alt="Magen Download"><div><h3>Magen Download<span class="v">v2.2.11</span></h3><p>A link goes in, a file comes home. Media from supported sites, saved to your storage for good.</p></div><a class="dl" href="https://github.com/magen-gillan/Magen-download/releases/latest" target="_blank" rel="noreferrer">Download</a></article>
+      <article class="app"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-audio.jpg" alt="Magen Audio"><div><h3>Magen Audio<span class="v">v2.9.10</span></h3><p>Your music library with Arabic handled the way it should be: correct titles, correct direction, no fuss.</p></div><a class="dl" href="https://github.com/magen-gillan/magen-audio/releases/latest" target="_blank" rel="noreferrer">Download</a></article>
+      <article class="app"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-wallpaper.jpg" alt="Magen Wallpaper"><div><h3>Magen Wallpaper<span class="v">v4.0.16</span></h3><p>Albums from your own folders, rotating as wallpaper. Your photographs never leave the device.</p></div><a class="dl" href="https://github.com/magen-gillan/magen-wallpaper/releases/latest" target="_blank" rel="noreferrer">Download</a></article>
+    </div>
+
+    <div class="river" id="n5river">
+      <h2 class="disp">Software, like a river, should <span class="c">run where it is needed</span> and leave no mark it does not have to.</h2>
+      <p>That is the whole philosophy. The apps work offline, in Arabic and English, and their code sits in public for anyone to check. The numbers below are GitHub's own count, not a marketing figure.</p>
+      <div class="fact"><div><div class="v">233</div><div class="l">downloads, all apps</div></div><div><div class="v">89</div><div class="l">of them Audio alone</div></div><div><div class="v">4</div><div class="l">apps, one maker</div></div><div><div class="v">0</div><div class="l">accounts required</div></div></div>
+    </div>
+
+    <div class="qa" id="n5qa">
+      <h2 class="disp">Questions</h2>
+      <details><summary>Are the apps really free?</summary><p>Yes. Free to download, free to use, and the source code is open on GitHub.</p></details>
+      <details><summary>Where do downloads come from?</summary><p>GitHub Releases, directly from the maker. This page only ever links there.</p></details>
+      <details><summary>Do the apps need the internet?</summary><p>Only Download does, to fetch media. Player, Audio and Wallpaper are built for local files.</p></details>
+      <details><summary>Is Arabic supported?</summary><p>Yes, throughout, with full right to left support in Magen Audio.</p></details>
+    </div>
+  </div>
+  <footer><div class="wrap foot"><span><b>Magen Gillan</b> · © 2026</span><span>Theme: Nile Dusk, made for this page.</span><span>github.com/magen-gillan</span></div></footer>
+</div>
+</div>
+
+<!-- ================= MODEL 6 (Modern Web Guidance) ================= -->
+<div class="model" id="model6" hidden>
+<div class="m6">
+  <div class="progress" aria-hidden="true"><i></i></div>
+  <div class="wrap">
+    <nav>
+      <img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-logo.jpg" alt="Magen Gillan logo">
+      <span class="nm">magen<span>_</span>gillan</span>
+      <div class="lk"><a href="#n6apps">Apps</a><a href="#n6specs">Specs</a><a href="#n6qa">FAQ</a><a class="btn" style="padding:10px 18px" href="https://github.com/magen-gillan" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+    </nav>
+
+    <div class="hero">
+      <h1>Four apps.<br>Zero <span class="cy">JavaScript</span> tricks needed to love them.</h1>
+      <p class="sub">This page runs on the modern web platform itself: scroll-driven animation, native popovers, container queries. The apps it presents are built with the same respect for the platform they run on. Free, open source, on GitHub.</p>
+      <div class="row"><a class="btn" href="#n6apps">Browse the apps</a><a class="btn gh" href="https://github.com/magen-gillan" target="_blank" rel="noreferrer">github.com/magen-gillan</a></div>
+    </div>
+
+    <section class="blk" id="n6apps">
+      <h2>The apps</h2>
+      <p class="intro">Each card answers to its container, not the window: resize the page and watch the layout re-decide itself. The Details buttons open native popovers, no scripts involved in opening them.</p>
+      <div class="deck"><div class="cards">
+        <article class="card rv"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-player.jpg" alt="Magen Player"><div><h3>Magen Player<span class="v">v5.5.10</span></h3><p>Local video, played natively and offline. The player your gallery always wanted.</p><div class="row"><a class="dl" href="https://github.com/magen-gillan/magen-player/releases/latest" target="_blank" rel="noreferrer">Download ↓</a><button class="info" popovertarget="pop-player">Details</button></div></div></article>
+        <article class="card rv"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-download.jpg" alt="Magen Download"><div><h3>Magen Download<span class="v">v2.2.11</span></h3><p>Media from supported sites, saved straight to your device storage.</p><div class="row"><a class="dl" href="https://github.com/magen-gillan/Magen-download/releases/latest" target="_blank" rel="noreferrer">Download ↓</a><button class="info" popovertarget="pop-download">Details</button></div></div></article>
+        <article class="card rv"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-audio.jpg" alt="Magen Audio"><div><h3>Magen Audio<span class="v">v2.9.10</span></h3><p>Your music library, with Arabic and right to left done properly.</p><div class="row"><a class="dl" href="https://github.com/magen-gillan/magen-audio/releases/latest" target="_blank" rel="noreferrer">Download ↓</a><button class="info" popovertarget="pop-audio">Details</button></div></div></article>
+        <article class="card rv"><img src="https://magen-gillan.github.io/magen-portfolio/assets/magen-wallpaper.jpg" alt="Magen Wallpaper"><div><h3>Magen Wallpaper<span class="v">v4.0.16</span></h3><p>Wallpaper albums built from your own folders. Private by architecture.</p><div class="row"><a class="dl" href="https://github.com/magen-gillan/magen-wallpaper/releases/latest" target="_blank" rel="noreferrer">Download ↓</a><button class="info" popovertarget="pop-wallpaper">Details</button></div></div></article>
+      </div></div>
+      <div popover id="pop-player"><h4>Magen Player</h4><p class="mono">LATEST v5.5.10 · 72 DOWNLOADS</p><p style="margin-top:10px">Plays local video files fully offline. 27 APK assets published across 12 public releases, all on GitHub.</p></div>
+      <div popover id="pop-download"><h4>Magen Download</h4><p class="mono">LATEST v2.2.11 · 23 DOWNLOADS</p><p style="margin-top:10px">Fetches media from supported sites to your phone. Needs a connection only while fetching.</p></div>
+      <div popover id="pop-audio"><h4>Magen Audio</h4><p class="mono">LATEST v2.9.10 · 89 DOWNLOADS</p><p style="margin-top:10px">The most downloaded Magen app. Full Arabic and right to left support for mixed libraries.</p></div>
+      <div popover id="pop-wallpaper"><h4>Magen Wallpaper</h4><p class="mono">LATEST v4.0.16 · 49 DOWNLOADS</p><p style="margin-top:10px">Builds rotating wallpaper albums from folders on your device. Nothing is uploaded, ever.</p></div>
+    </section>
+
+    <section class="blk" id="n6specs">
+      <h2>Specifications</h2>
+      <p class="intro">The whole product line, measured. Download counts are GitHub's own release counters.</p>
+      <div class="specs">
+        <div class="spec rv"><div class="v">233<i>+</i></div><div class="l">Total APK downloads across all four repositories</div></div>
+        <div class="spec rv"><div class="v">4</div><div class="l">Apps in the suite, each with a single job</div></div>
+        <div class="spec rv"><div class="v">2</div><div class="l">Interface languages: Arabic and English</div></div>
+        <div class="spec rv"><div class="v">0</div><div class="l">Accounts, trackers or uploads involved</div></div>
+      </div>
+    </section>
+
+    <section class="blk" id="n6qa" style="border-top:none;padding-top:0">
+      <h2>Questions</h2>
+      <div class="qa" style="margin-top:40px">
+        <details><summary>What does this page demonstrate?</summary><p>Scroll-driven animations tied to view timelines, native popovers opened declaratively, container queries, color-mix, and starting-style transitions, all with reduced-motion respected. Modern Web Guidance supplied the patterns.</p></details>
+        <details><summary>And the apps, what do they cost?</summary><p>Nothing. All four are free and open source, published on GitHub Releases.</p></details>
+        <details><summary>Do the apps upload my files?</summary><p>No. Player, Audio and Wallpaper operate on files stored on your device.</p></details>
+        <details><summary>Is Arabic supported?</summary><p>Yes, across the suite, with full right to left support in Magen Audio.</p></details>
+      </div>
+    </section>
+  </div>
+  <footer><div class="wrap foot"><span><b>Magen Gillan</b> · © 2026</span><span class="mono">BUILT ON THE MODERN WEB PLATFORM</span><span>github.com/magen-gillan</span></div></footer>
+</div>
+</div>
+
+
+<script>
+  const order = ['modelMain', 'model3', 'model4', 'model5', 'model6'];
+  const names = {
+    modelMain: 'الصفحة الرئيسية — المربع الدوّار',
+    model3: 'النموذج الثالث — Taste',
+    model4: 'النموذج الرابع — Impeccable',
+    model5: 'النموذج الخامس — Theme Factory',
+    model6: 'النموذج السادس — Modern Web Guidance'
+  };
+  let idx = 0;
+  const cur = document.getElementById('curName');
+  document.getElementById('themeBtn').addEventListener('click', () => {
+    document.getElementById(order[idx]).hidden = true;
+    idx = (idx + 1) % order.length;
+    const el = document.getElementById(order[idx]);
+    el.hidden = false;
+    cur.textContent = names[order[idx]];
+    window.scrollTo({ top: 0 });
+  });
+</script>
+</body>
+</html>
